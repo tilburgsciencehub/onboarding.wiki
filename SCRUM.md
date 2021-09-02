@@ -30,6 +30,8 @@ Scrum defines three main roles for members of the team: the product owner, the S
 
 To assign tasks, schedule future ones, and keep track of everything that's happening in our team, we use the **[Projects](https://github.com/tilburgsciencehub/onboard/projects/1)** tab of a GitHub repository as a sort of kanban board. The board of this very repository, for instance, is for general tasks in our team of RAs.
 
+Please, always keep track of the time you spend working. We suggest you to use a time tracking app for that, which can automatically track your time and create reports with stats in it. There are many of them, for instance: [Clockify](https://clockify.me), [Tyme App](https://www.tyme-app.com/en/).
+
 ## Weekly check-in meeting for RAs
 
 Each week we'll schedule a quick check-in meeting with all the RAs to see how things are going. Before the meeting, you're invited to send us the following via email, referring to the previous week:
