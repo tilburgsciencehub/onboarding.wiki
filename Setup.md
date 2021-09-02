@@ -34,14 +34,14 @@ You can read more on [how to work with large files on GitHub here](https://tilbu
 
 We use [Research Drive](https://www.surf.nl/en/research-drive-securely-and-easily-store-and-share-research-data), a data storage service bu SURF, to store files that are too big for GitHub (even with LFS), files that need to be shared across multiple projects, archives from pre-GitHub projects, and other kinds of files that don't have a natural home in repositories (e.g., raw data). Think of it as a sort of Dropbox.
 
-**Setup Steps:** If you are an employee at Tilburg University, you can request access to Research Drive by contacting the [Research Data Office](https://www.tilburguniversity.edu/intranet/research-support-portal/rdm/advice). Ask then a team member to give you access to the appropriate directories you will need for your project(s).
+**Setup Steps:** If you are an employee at Tilburg University, you can request access to Research Drive by contacting the [Research Data Office](https://www.tilburguniversity.edu/intranet/research-support-portal/rdm/advice). Ask then a a member of your team to give you access to the appropriate directories you will need for your project(s).
 
 
 ### `rclone`
 
 Use `rclone` to selectively access, download, upload, move and delete data on Research Drive. This will save you disk space - you won't need to download the entire project directory on your local disk.
 
-**Setup Steps:** On your personal machine, run the command `brew install rclone` or download from [rclone.org](https://rclone.org/downloads/). On Sherlock, make sure that `module load rclone` is in your `./bash_profile`. In either case, follow these [instructions to access Research Drive via `rclone`](https://wiki.surfnet.nl/display/RDRIVE/4.+Access+Research+Drive+via+Rclone).
+**Setup Steps:** On your personal machine, run the command `brew install rclone` or download from [rclone.org](https://rclone.org/downloads/). On computing services and research clusters, make sure that `module load rclone` is in your `./bash_profile`. In either case, follow these [instructions to access Research Drive via `rclone`](https://wiki.surfnet.nl/display/RDRIVE/4.+Access+Research+Drive+via+Rclone).
 
 ### Python
 
@@ -76,4 +76,4 @@ Sometimes it would take too long to run an analysis on your own PC. Or maybe it'
 
 ### Make and other optional tools
 
-Some other tools may be needed depending on your project needs and level of automation. For instance, some workflows can be automated using [Make](https://tilburgsciencehub.com/get/make). If you're interested in pipeline automation using Make, we suggest you read [this tutorial](https://tilburgsciencehub.com/practice/pipeline-automation).
+Some other tools may be needed depending on your project needs and level of automation. For instance, some workflows can be automated using [Make](https://tilburgsciencehub.com/get/make). If you're interested in pipeline automation using Make, we suggest you to read [this tutorial](https://tilburgsciencehub.com/practice/pipeline-automation).

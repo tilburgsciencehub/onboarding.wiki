@@ -13,8 +13,7 @@
 ### Appendices
 * [Autofilling Values](https://github.com/tilburgsciencehub/onboard/wiki/Autofilling-Values)
 * [IT Support](https://github.com/tilburgsciencehub/onboard/wiki/IT-Support)
-* [Research Clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters)
-* [Legacy Tools](https://github.com/tilburgsciencehub/onboard/wiki/Legacy-Tools)
+* [Blade and Research Clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters)
 * Style Guides
     - [Papers](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
     - [Python](https://github.com/tilburgsciencehub/onboard/wiki/Python)
@@ -22,10 +21,3 @@
     - [Stata](https://github.com/tilburgsciencehub/onboard/wiki/Stata)
     - [C](https://github.com/tilburgsciencehub/onboard/wiki/C)
 * [Mothballing Projects](https://github.com/tilburgsciencehub/onboard/wiki/Mothball)
-* [PhD Applications](https://github.com/tilburgsciencehub/onboard/wiki/PhD-Applications)
-* Gentzkow-Shapiro Lab Notes
-    - [Lab Admin](https://github.com/tilburgsciencehub/onboard/wiki/Lab-Administration)
-    - [Dropbox](https://github.com/tilburgsciencehub/onboard/wiki/Dropbox)
-* Allcott-Gentzkow Lab Notes
-    - [Meeting Notes](https://github.com/tilburgsciencehub/onboard/wiki/Meeting-Notes)
-* [JMSLab Notes](https://github.com/gslab-econ/ra-manual/wiki/JMSLab-Notes)

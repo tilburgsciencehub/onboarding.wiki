@@ -1,91 +1,125 @@
-Computing clusters allow us to outsource computationally expensive jobs to external computer banks. If you are unsure of whether a job should be submitted to a cluster, first ask another RA and then proceed to MG and JMS if necessary.
+Computing services and research clusters allow us to outsource computationally expensive jobs to external computer banks. If you are unsure of whether a job should be submitted to a cluster, first ask another RA and then proceed to your supervisor if necessary. Generally speaking, though, you may want to use such services if it would take too long to run the analysis on your own PC.
 
-### **SLURM**
-The Simple Linux Utility for Resource Management (SLURM) is used by most computing clusters. One can find a comprehensive guide on SLURM through its [homepage](https://slurm.schedmd.com/overview.html) and a quick cheatsheet on SLURM at this [Slurm 101 website](https://www.brightcomputing.com/blog/how-to-use-slurm-linux-clusters).
+## **Blade**
+Blade Computing is a service by Tilburg University's Library and IT Services (LIS) and find its origins at TiSEM's Finance department. A cost-effective, on-line computing environment was needed, which could be used by PhD's and the research-group alike.
 
-The basic workflow in these clusters is the same as in the local computer.  One should always check/test the code carefully before submitting to the clusters. 
+The environment consists of powerful servers on which researchers can interactively work on data and run statistical computations. This Windows based environment, which looks and feels like a regular Windows desktop.
 
+It's accessible through a web-portal. When logged on to the blade 24 CPU’s and 384 GB of memory are available. Furthermore the blade is equipped with SSD’s to speed up your I/O.
 
-###  **Sherlock**
-Sherlock is the computing cluster for Stanford which uses SLURM. The following are some tips for quickly getting started on these clusters:
+*Pros:*
+- User-friendly
+- Access to Tilburg University's network drives, such as the 'Storage for Researchers'-service.
+- Most of Tilburg University's expensive statistical software is available e.g. StataMP.
 
+*Cons:*
+- It’s not a cluster; the servers’ resources are the limit.
+- Resources on the server are shared with others.
 
-#### **Logging in**
-You can access Sherlock from your terminal by running:
+### How to access Blade
 
-```
-ssh SUNetID@login.sherlock.stanford.edu 
-```
-For first time logging in, please check this  [Sherlock guide](https://www.sherlock.stanford.edu/docs/getting-started/connecting/) to set up your credentials.
+You can [request access to Blade](https://servicedesk.uvt.nl/tas/public/ssp/content/detail/knowledgeitem?unid=db72c119bf344fb78a196d5b6c669ecc) via the IT Service Desk and filling in a form. Access for external researchers is possible. The guest researcher needs to have a Tilburg University username, a so-called PNIL-account (staff-not-on-payroll).
+These accounts can be requested at the HRM department.
 
-On Sherlock, we should clone our directories to personal folders in `gentzkow` that can be accessed via running the command `cd $OAK`.
+Once your request is approved, you can access Blade:
 
+- On a **Windows, macOS, ChromeOS or Linux** computer enter the following url in a recent version of your web browser and sign in with your TiU credentials: https://rdweb.campus.uvt.nl/RDWeb/webclient/
 
-#### **Installing and loading software**
-Upon first logging into the cluster, you can install desired softwares by trying the followings in order: 
+**If this doesn't work**, proceed with the following:
 
-- use `module avail` to see if the software is already installed in the cluster. If so, use module load <name> to load the software.
-- use `brew install <name>` if the software is available in Homebrew.
-- use `wget` and `unzip/tar`.
-- contact  [Sherlock Support](https://www.sherlock.stanford.edu/docs/overview/introduction/#support) support for the cluster if all the above methods fail.
+- On a **Windows** computer use the following url in web browser and sign in with your TiU credentials (campus\TiU username): https://rdweb.campus.uvt.nl/
 
+- On a **macOS** computer use Microsoft Remote Desktop Client for Mac (install from App Store), use this webfeed URL `https://rdweb.campus.uvt.nl/RDWeb/feed/webfeed.aspx` and sign in with your TiU credentials (campus\TiU username)
 
-#### **Setting up the environment**
-You should follow the protocol defined by the points below to set up your environment.
+- On a **Linux** computer use the url https://rdweb.campus.uvt.nl/ to download the rdp file and import the file in Remmina client (Ubuntu software). Edit settings to sign in with your TiU credentials.
 
-1. Explicitly specify your  Python or Conda path at the beginning of your `.bashrc` script , by setting  : 
-```
-export PYTHONPATH=$OAK/<YourPythonPathInSherlock>/python3.6/site-packages:$PYTHONPATH
-```
-or if using Conda : 
-```
-source <YourCondaPathInSherlock>/conda.sh
-conda activate <CONDAENVIRONMENT>
-```
-2. Load the needed modules. 
-3. Initialize your environment as required by your project (usually in a repository README or wiki).
+You can download a one-page PDF quickstart guide [here](https://servicedesk.uvt.nl/tas/public/dispatcherpublicservlet/D4HMCQZAZ8JTL47KA4RA9NZ1U7MELV69YKH0W3ZRSZN33/One-Page-Quickstart-Guide%20RDP%20client%20-%20TiU%20BladeComputing.pdf).
 
+## IMPORTANT! Scheduled maintenance
 
+Every Friday after the 2nd Tuesday of the month the TiU Blades will be put offline for maintenance. You will receive an email remainder each month.
 
-#### **Testing**
-There are two steps of testing that you should follow.
+Do **NOT** run your analyses when maintenance is performed, because unsaved work will be lost.
 
-1. Test your bash script before submitting a job to be sure that the environment is set up accordingly. 
+Moreover, each month during the maintenance period, **all personal data stored locally on Blade on scratch drives (D:) will be erased!** Therefore, you should backup your files before.
 
-One way to do this is to have your `sbatch` script call only a specific `lib` file. 
-These files gather functions that  are used throughout the repository, and hence run fast. However, they need your environment to be fully working to run and thus serve  as a fast check for your environment setup. 
+## Where to save your files
 
-In general, your jobs are assigned a node depending on their priority and the resources needed. If you allocate your job only to the `gentzkow partition` (see below) then it will run whenever the partition has a free node, regardless of the time or memory requested. However, if you opt for multiple partitions, then the allocation depends on the time and memory requested.  
+**M / S / T drive**
+- Use M / S / T disc for storing data that must be retained.
 
-Since your environment testing is fast, we suggest that you adjust the time and memory needed and then allocate your job to multiple partitions : `#SBATCH --partition=gentzkow,owners` to  access whichever is free. 
-Remember to remove the  `owners partition` to run your full job as you do not have priority on it.
+**D drive (Scratch)**
+- Use only the D-disk (Scratch) for temporary data storage.
+During standard (monthly) maintenance, the D drive is deleted.
 
+**C drive**
+- The C drive is only intended for the Operating System and Applications.
 
-2. Test your full script by running it on a subset of the data. You can also interactively test out your code by running the command `sdev -m16GB`
+**E drive**
+- The E-disk has been used since 12-10-2018 to store the local user profiles. (This because of possible filling up of the C-drive and thus undermining the entire server).
+- The E-disk contains the user profiles (with, for example, python packages). This E-disk is automatically deleted on restart.
 
+## SURFsara's LISA cluster
 
-#### **Running jobs**
-After setting up your environment and testing your code you can submit a job.
-Cluster-specific guides on submitting and running jobs can be found [here](https://www.sherlock.stanford.edu/docs/getting-started/submitting/) for Sherlock.
+If Blade Computing is not sufficient then the LISA Cluster may offer a solution. Hundreds of servers can be accessed via a so-called queue system. The execution of a calculation task can be assigned to multiple servers. As soon as the number of required servers is available, the assignment is executed.
+Some of the servers are linked to each other via a so-called high-speed link (infiniband). This part of the LISA Cluster is a good choice for executing an assignment that requires a great deal of communication between servers.
+The support desk of SurfSARA can support in use. The support desk has templates and sample applications and offers workshops for beginners.
 
-You should follow the protocol defined by the points below before submitting a job.
+*Pros:*
+- Hundreds of servers are available (cluster).
+- Access to a huge amount of software.
+- Users do not have to share the resources, but have exclusive access.
 
+*Cons:*
+- Steep learning curve. Knowledge is required to be able to build an efficient job.
+- No direct access to the joint network of Tilburg University.
+- There may be a queue and thus waiting time.
+- Less interactive because of the queue principle.
 
+## How to access LISA cluster
 
-#### **Stanford gentzkow node**
-MG has purchased resources on Stanford's Sherlock 2 cluster. Jobs submitted to this partition only compete with other lab members for resources, and interactive jobs can request all available resources. The partition consists of:
+You can [request access to Blade](https://servicedesk.uvt.nl/tas/public/ssp/content/serviceflow?unid=8607361336ec4bcf8989e82f168602e7&openedFromService=true) via the IT Service Desk and filling in a form.
 
-- A single Dell C6320 server with 20 cores, 256G of RAM, and a 200G SSD.
+Once your request is approved, you can connect to LISA:
 
-You can submit all your jobs to multiple partitions. This is done by setting `#SBATCH --partition=gentzkow,hns,normal` at the beginning of your sbatch script. 
+**Windows**
 
+- There is more than one way to make a connection, we take PuTTY. If that program is not present on your system, you should install it now: go to the PuTTY download page and download putty.exe. Start PuTTY and fill in under 'Host Name (or IP address)'
 
+- lisa.surfsara.nl
+Check the 'Connection type' radio button labeled 'SSH', click the 'Open' button.
 
-#### **Stanford Humanities and Sciences nodes**
-The Humanities and Sciences Dean's Office at Stanford has purchased Sherlock nodes for its researchers' exclusive use. These nodes belong to the hns partition. This partition consists of:
+**Linux**
 
-- 10 CPU nodes, which have 64 GB of RAM and 16 multi-core CPUs, and
-- hns_gpu, a graphical processing unit node with 128 GB of RAM, a 8 Tesla K80 GPU @ 1.87 Tflops (double precision) and a 5.60 Tflops GPU (single precision), and 16 CPUs.
-- a large memory node with 1.5 TB of RAM. Job requests that require over 64 GB of RAM are automatically sent to this node.
+Open a terminal window (for Ubuntu users: you find that here: 'Accessories - Terminal'). In that terminal window, type:
 
-Access these nodes by adding `-p hns` to our job submission requests. Similarly, we can run graphical processing unit (GPU) jobs by adding `-p hns_gpu --gres gpu:1` to our request commands.
+- ssh <your_username>@lisa.surfsara.nl
+
+If the ssh command cannot be found, install the ssh-client. For Ubuntu users:
+
+- sudo apt-get install openssh-client
+
+**MacOS**
+
+Open a terminal window (You find that here: 'Applications - Utilities - Terminal'). In that terminal window, type:
+
+- ssh <your_username>@lisa.surfsara.nl
+
+## SURFsara's Cartesius Cluster
+
+Cartesius is a supercomputer in the true sense of the word. All servers in the cluster are linked with high-speed connections to form a very large computer. Cartesius is best suited for calculations in which the individual components (functions and procedures) have a great interdependence.
+A so-called Graphical Processing Unit (GPU) is also offered on this environment. In some cases, for example with Floating Point calculations, running a program on a Graphics adapter is much more efficient than on a computer processor.
+
+*Pros:*
+- The most rapid solution.
+- Graphical Processing Unit (GPU) available.
+- A huge amount of software.
+- Users do not have to share resources, but have exclusive access.
+
+*Cons:*
+- Steep learning curve. Knowledge is required to be able to build an efficient job.
+- No direct access to the joint network of Tilburg University.
+- There may be a queue and thus waiting time.
+- Less interactive because of the queue principle.
+
+You can find more information about the Cartesius cluster and how to connect to it on the [IT Service Desk](https://servicedesk.uvt.nl/tas/public/ssp/content/detail/service?unid=d3f67e5b448d4f629aa68ec1ac9578ce).

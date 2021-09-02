@@ -6,4 +6,3 @@ A *[mothballed](http://npic.orst.edu/images/mothballNN.gif)* repository refers t
 2. All branches have been merged to master if they contain completed work that we would like to keep. Once relevant branches have been merged to master, all branches should be deleted.
 3. Complete copies of all relevant data (both raw and cleaned) have been documented and stored somewhere safe and easily accessible.
 4. A "Mothball" page has been added to the repository wiki with a summary of what we did in the project, why we decided to pause work, and the state we are leaving the project in.
-
