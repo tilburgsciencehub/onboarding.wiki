@@ -37,7 +37,7 @@ You can download a one-page PDF quickstart guide [here](https://servicedesk.uvt.
 
 ## IMPORTANT! Scheduled maintenance
 
-Every Friday after the 2nd Tuesday of the month the TiU Blades will be put offline for maintenance. You will receive an email remainder each month.
+Every Friday after the 2nd Tuesday of the month the TiU Blades will be put offline for maintenance. You will receive an email reminder each month.
 
 Do **NOT** run your analyses when maintenance is performed, because unsaved work will be lost.
 
@@ -78,7 +78,7 @@ The support desk of SurfSARA can support in use. The support desk has templates 
 
 ## How to access LISA cluster
 
-You can [request access to Blade](https://servicedesk.uvt.nl/tas/public/ssp/content/serviceflow?unid=8607361336ec4bcf8989e82f168602e7&openedFromService=true) via the IT Service Desk and filling in a form.
+You can [request access to LISA](https://servicedesk.uvt.nl/tas/public/ssp/content/serviceflow?unid=8607361336ec4bcf8989e82f168602e7&openedFromService=true) via the IT Service Desk and filling in a form.
 
 Once your request is approved, you can connect to LISA:
 
