@@ -1,5 +1,3 @@
-![Tilburg Science Hub Logo](https://tilburgsciencehub.com/img/logo.svg)
-
 Welcome to the Onboarding Wiki for members of the Tilburg Science Hub team (e.g., research assistants!).
 
 __Please get started using the sidebar menu!__
