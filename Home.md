@@ -1,5 +1,9 @@
-Welcome to the RA Onboarding wiki!
+![Tilburg Science Hub Logo](https://tilburgsciencehub.com/img/logo.svg)
 
-Get started using the sidebar menu.
+Welcome to the Onboarding Wiki for members of the Tilburg Science Hub team (e.g., research assistants!).
 
-This wiki is based on the [Gslab-econ RA Manual](https://github.com/gslab-econ/ra-manual/wiki).
+__Please get started using the sidebar menu!__
+
+
+***
+We thankfully acknowledge the [Gslab-econ RA Manual](https://github.com/gslab-econ/ra-manual/wiki), on the basis of which this Wiki has been started.
