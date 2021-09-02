@@ -36,6 +36,13 @@ We use [Research Drive](https://www.surf.nl/en/research-drive-securely-and-easil
 
 **Setup Steps:** If you are an employee at Tilburg University, you can request access to Research Drive by contacting the [Research Data Office](https://www.tilburguniversity.edu/intranet/research-support-portal/rdm/advice). Ask then a team member to give you access to the appropriate directories you will need for your project(s).
 
+
+### `rclone`
+
+Use `rclone` to selectively access, download, upload, move and delete data on Research Drive. This will save you disk space - you won't need to download the entire project directory on your local disk.
+
+**Setup Steps:** On your personal machine, run the command `brew install rclone` or download from [rclone.org](https://rclone.org/downloads/). On Sherlock, make sure that `module load rclone` is in your `./bash_profile`. In either case, follow these [instructions to access Research Drive via `rclone`](https://wiki.surfnet.nl/display/RDRIVE/4.+Access+Research+Drive+via+Rclone).
+
 ### Python
 
 We use Python to control the running of code and for many other data building and analysis tasks. We compiled a list of [resources to get you started learning Python](https://tilburgsciencehub.com/learn/python). There are also many other excellent online introductions to Python, including [this one](http://swcarpentry.github.io/python-novice-inflammation/) from Software Carpentry. The book [Learning Python](https://www.amazon.com/Learning-Python-5th-Mark-Lutz/dp/1449355730/ref=sr_1_3?ie=UTF8&qid=1531952469&sr=8-3&keywords=learning+python) by Mark Lutz is a definitive manual. [Datacamp](https://www.datacamp.com/) is a very useful set of interactive courses focusing specifically on data analysis; several introductory courses are free, while more advanced courses require a subscription.

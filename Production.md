@@ -27,7 +27,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
      * Each task has a default time estimate and number of RAs assigned to it. If it looks like the time it will take to complete a task is much longer than the time estimate, consult PIs.
 
 ## Task [PRESS]: Notify university communications office
- 
+
    * Check with PIs whether this is needed
 
 ## Task [DUA]: Check DUAs for review requirements
@@ -36,10 +36,10 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   | Expected Hours | 50% Confidence Interval | # of RAs |
   | -------------- | ----------------------- | -------- |
-  | 1              | (0 - 3)                 | 1        | 
+  | 1              | (0 - 3)                 | 1        |
 
   * Check DUAs. If any require notification in advance of posting/journal submission, flag for PIs.
-  * May be efficient to combine with [[SOURCE]](https://github.com/gslab-econ/ra-manual/wiki/Production#task-source-check-acknowledgment-of-sources).
+  * May be efficient to combine with [[SOURCE]](https://github.com/tilburgsciencehub/onboard/wiki/Production#task-source-check-acknowledgment-of-sources).
 
 ## Task [PRELIM]: Things to double-check in code & analysis
 
@@ -47,7 +47,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   | Expected Hours | 50% Confidence Interval | # of RAs |
   | -------------- | ----------------------- | -------- |
-  | 2              | (0.5 - 4)               | 1        | 
+  | 2              | (0.5 - 4)               | 1        |
 
 
 ### Steps
@@ -73,7 +73,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  Confirm that scons run is up to date and sources/targets are defined appropriately.
 
-### Deliverables 
+### Deliverables
 
   * A list of any external calls that are out of date and would impact the results.
 
@@ -93,19 +93,19 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  All references in the bibliography are cited somewhere in the text.
 
-  *  Author names and years in text citations are correct and in-text citations follow the formatting guidance in the [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers) including punctuation.
+  *  Author names and years in text citations are correct and in-text citations follow the formatting guidance in the [paper style guide](https://github.com/tilburgsciencehub/onboard/wiki/Papers) including punctuation.
 
   *  If we are citing working papers, these have not in fact been published. If they have we should update the reference accordingly.
 
   *  The references list is correct and uses a consistent style. (It is not important which style guide we follow, just that we are consistent.)
 
-### Deliverables 
+### Deliverables
 
   *  An updated `draft.lyx/online.lyx` file with corrected in-text citations and references.
 
   *  A single pdf document that highlights (using Acrobat commenting tools) any changes that are substantive enough to require review by PIs.
 
-## Task [PROOF]: Proofread spelling, grammar, table references, math, etc. 
+## Task [PROOF]: Proofread spelling, grammar, table references, math, etc.
 
 ### Work allocation
 
@@ -113,11 +113,11 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   | -------------- | ----------------------- | -------- |
   | 16             | (8 - 24)                | 2        |
 
-### Goals 
+### Goals
 
   *  Typos, spelling/grammar errors, unclear wording, etc. corrected (don’t forget to include table notes, figure notes, footnotes, axis labels, appendices, etc.)
 
-  *  Follow rules outlined in [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers)
+  *  Follow rules outlined in [paper style guide](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
 
   *  References to any sections of the paper or tables or figures check out, in the sense that the referenced object exists and seems to have the information promised by the reference
 
@@ -129,11 +129,11 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
 ### Deliverables
 
-  *  If you notice a recurring issue, let PIs know immediately via comment thread, and provide examples in the thread. PIs will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the  [paper style guide](https://github.com/gslab-econ/ra-manual/wiki/Papers) should be updated to clarify the issue.
+  *  If you notice a recurring issue, let PIs know immediately via comment thread, and provide examples in the thread. PIs will weigh in with instructions to (i) address the issue throughout; (ii) ignore; (iii) do not change but flag all instances in the final deliverable. MG/JMS will also instruct on whether the  [paper style guide](https://github.com/tilburgsciencehub/onboard/wiki/Papers) should be updated to clarify the issue.
 
   *  A single pdf document with all changes/comments clearly marked using Adobe Acrobat’s commenting tools. Recurring issues are flagged individually only if requested by PIs per the preceding.
 
-## Task [FACT]: Check all factual claims made in the paper 
+## Task [FACT]: Check all factual claims made in the paper
 
 ### Work allocation
 
@@ -141,9 +141,9 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   | -------------- | ----------------------- | -------- |
   | 6              | (4 - 8)                 | 2        |
 
-### Goals 
+### Goals
 
-  *  Every quantitative/factual claim made in the paper is either [autofilled](https://github.com/gslab-econ/ra-manual/wiki/Autofilling-Values) or is supported by (i) a citation, (ii) an entry in a table, (iii) a figure, or (iv) a result shown in a supporting pdf document within the drafts directory (e.g., text.pdf). Log files external to the drafts do not qualify as supporting documents.
+  *  Every quantitative/factual claim made in the paper is either [autofilled](https://github.com/tilburgsciencehub/onboard/wiki/Autofilling-Values) or is supported by (i) a citation, (ii) an entry in a table, (iii) a figure, or (iv) a result shown in a supporting pdf document within the drafts directory (e.g., text.pdf). Log files external to the drafts do not qualify as supporting documents.
 
   *  If a fact is supported by a citation, it is not necessary to check the paper or book we are citing to verify that it contains the fact.
 
@@ -160,10 +160,10 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   *  A version of text.pdf with comments noting, for each table and figure, either (i) a place it is referenced in the paper or online appendix, or (ii) that the table or figure does not appear to be referenced.
 
   *  A version of the online appendix with comments noting, for each table and figure, either (i) a place it is referenced in the paper or online appendix, or (ii) that the table or figure does not appear to be referenced, as well as whether the object is in the correct position.
- 
+
   * Versions of the preceding files labeled "for attention" that include only flags for items that need review.
 
-## Task [DEF]: Check sample and variable definitions 
+## Task [DEF]: Check sample and variable definitions
 
 ### Work allocation
 
@@ -177,23 +177,23 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  Checking every variable and sample definition can for some projects take a large amount of time. By default, this task should be limited to a single person-day of work. Unless specifically directed otherwise, you should focus on checking the definition of the main sample(s) in the paper and variables in the core specification(s), and either ignore or just spot-check robustness analyses, supplemental analyses in appendices, etc.
 
-### Deliverables 
+### Deliverables
 
   *  A list of any inconsistencies between text and code
 
-## Task [SOURCE]: Check Acknowledgment of Sources 
+## Task [SOURCE]: Check Acknowledgment of Sources
 
 ### Work allocation
-   
+
   | Expected Hours | 50% Confidence Interval | # of RAs |
   | -------------- | ----------------------- | -------- |
   | 1              | (0.5 - 2)               | 1        |
 
-### Goals 
+### Goals
 
   *  Data sources are acknowledged in a manner consistent with our agreement with the data provider.
 
-### Deliverables 
+### Deliverables
 
   *  A single pdf document with proposed changes to acknowledgments clearly marked using Adobe Acrobat’s commenting tools. Comments should identify acknowledgments that need to be added along with proposed wording, as well as proposed revisions to existing acknowledgments. Comments should identify the source in the repository of the relevant user agreement.
 
@@ -207,7 +207,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   | -------------- | ----------------------- | -------- |
   | 1              | (0.5 - 2)               | 1        |
 
-### Goals 
+### Goals
 
   *  Funding sources are acknowledged.
 
@@ -223,7 +223,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
      *  To catch unacknowledged funding sources, make a list of the funding sources acknowledged in each author's recent papers, excluding those already thanked here, and show each author this list to see if one or more of the sources should be thanked.
 
-## Task [PLOT]: Check printing of plots in black and white 
+## Task [PLOT]: Check printing of plots in black and white
 
 ### Work allocation
 
@@ -231,12 +231,12 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   | -------------- | ----------------------- | -------- |
   | 6              | (4 - 12)                | 1        |
 
-### Goals 
+### Goals
 
   *  Color plots print well in black and white; markers are sufficiently distinct
-  *  Plots follow the guidelines in [Data Visualization](https://github.com/gslab-econ/ra-manual/wiki/Data-Visualization).
+  *  Plots follow the guidelines in [Data Visualization](https://github.com/tilburgsciencehub/onboard/wiki/Data-Visualization).
 
-### Deliverables 
+### Deliverables
 
   *  A list of plots for which you think there are contrast issues in black and white, along with suggested fixes. (If it is easy to modify the plots, the ideal format for suggestions is graphics files attached to the relevant issue illustrating the proposed alternative coloring.)
 
@@ -249,13 +249,13 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   | -------------- | ----------------------- | -------- |
   | 8              | (2 - 16)                | 2        |
 
-### Goals 
+### Goals
 
   *  All nontrivial mathematical claims in the paper are documented.
 
   *  By default, this does not include checking statements within proofs. However, PIs should be consulted at the beginning of this task to confirm the desired scope.
 
-### Deliverables 
+### Deliverables
 
   *  A list of all theoretical claims that are made in the text of the paper that are not supported by proofs in the paper, appendices, or claims.pdf. For example, we may say, "It is easy to show that equations A, B, and C together imply equation D." You should not include claims that are completely obvious. We’re looking for things where if somebody came back and said, "I don’t believe this is true" we would need to go back and do at least a couple of lines of algebra to confirm that we’re right.
 
@@ -275,7 +275,7 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
 
   *  Every statement made in a cover letter to the editor or a reply to a referee is correct. If the statement refers to a change to the paper, the paper has changed as indicated since the previous submission. If the statement is a table or figure referenced but not shown in the paper, the table or figure presented to the editor/referee matches a supporting document.
 
-  *  Conduct [PROOF](https://github.com/gslab-econ/ra-manual/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies, with a focus on clear errors or issues that would cause confusion. Consistency in style is not that key in replies since they will not be published and are intrinsically transient. 
+  *  Conduct [PROOF](https://github.com/tilburgsciencehub/onboard/wiki/Paper-Production#task-proof-proofread-spelling-grammar-table-references-math-etc) on the cover letter and replies, with a focus on clear errors or issues that would cause confusion. Consistency in style is not that key in replies since they will not be published and are intrinsically transient.
 
 ### Deliverables
 
@@ -284,19 +284,19 @@ Whenever we get ready to circulate or submit a draft of a paper, the tasks below
   *  A single pdf document combining all responses to the editor/referees, with all unsupported/incorrect claims and the results from the PROOF clearly marked using Adobe Acrobat’s commenting tools. Please also note the specific table/figure/section number in which claims made in the responses are documented, unless these are already referenced by number.
 
 
-## Task [GALLEY]: Checking galley proofs 
+## Task [GALLEY]: Checking galley proofs
 
 ### Work allocation
 
-   *  Consult PIs. 
+   *  Consult PIs.
 
-### Goals 
+### Goals
 
   *  We have flagged all errors in translating our submitted manuscript into the journal’s typeset format.
 
   *  Note in particular that the goal here is not to proofread the paper (i.e., not to perform the above-listed steps). We presume we will have done that as of the last submission, so the only possible remaining errors are those from typesetting.
 
-### Deliverables 
+### Deliverables
 
   *  A single pdf document that lists all discrepancies between our original typeset manuscript as of the last submission to the journal and the galley proofs using Adobe Acrobat’s commenting tools. Pay special attention to the formatting of tables, figures, and equations, as these are where most discrepancies tend to arise. The pdf comments should be formatted in a manner suitable for direct transmission to the publisher.
 
