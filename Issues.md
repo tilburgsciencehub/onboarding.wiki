@@ -16,21 +16,21 @@ If work stops on an issue for any reason and is not expected to resume soon, the
 
 The issue title should be descriptive enough that somebody looking back at it later will be able to understand what the purpose of the issue was and how it fits into the larger context. It should use the imperative mood, and not end in a period ("Revise main figure") not ("main figure.").  [This post](https://chris.beams.io/posts/git-commit/) by Chris Beams has an excellent discussion of what makes a good Git commit message; the same principles apply to good issue titles as well.
 
-Good titles: 
-* Revise abstract 
-* Add 2016 data to main robustness figure 
-* Run bootstrap for IV regressions 
+Good titles:
+* Revise abstract
+* Add 2016 data to main robustness figure
+* Run bootstrap for IV regressions
 
 Bad titles:
-* abstract 
-* Robustness 
-* Incorrect inputs causing error. 
+* abstract
+* Robustness
+* Incorrect inputs causing error.
 
 ## Description
 
 The issue description should state the goals of the issue clearly. Like the title, it should usually be written in imperative mode. The description should be precise enough that a third party can judge whether the issue was completed or not. It should include enough explanation and context that someone who is not intimately familiar with the other work going on at that moment can understand it clearly -- remember that we will often be returning to these issues many months or even years later and trying to understand what was going on. If an issue relates directly to one or more other issues, this should be stated in the description with a link to the other isssue(s) (e.g., "Follow-up to #5").
 
-The same principles regarding hyperlinks, @-references, etc. in the discussion of [comments](https://github.com/gentzkow/ra-manual/wiki/Issues#comments) below apply to issue descriptions as well.
+The same principles regarding hyperlinks, @-references, etc. in the discussion of [comments](https://github.com/tilburgsciencehub/onboard/wiki/Issues#comments) below apply to issue descriptions as well.
 
 Good description:
 ```
@@ -40,7 +40,7 @@ Following #22, re-run the anlaysis on the Sherlock cluster to see if that improv
 * Run a minimal version of the base model on Sherlock's actual computing nodes.
 * Test the subsampling procedure on Sherlock's actual computing nodes
 
-Document necessary code changes to implement politext code on Sherlock and potential bottlenecks. 
+Document necessary code changes to implement politext code on Sherlock and potential bottlenecks.
 In the long term we want to migrate politext computing to Sherlock and this issue is a first step toward that.
 ```
 
@@ -51,17 +51,17 @@ Redoing everything on Sherlock including the subsampling. Remember we want alpha
 
 ## Comments
 
-Comments in Github issue threads are the main way we communicate about our work. 
+Comments in Github issue threads are the main way we communicate about our work.
 
 You can add comments to the thread in a browser or by replying to a notification email about the issue. When commenting by email reply, remember to *delete the quoted text of the email thread below your actual reply*. Otherwise, this will add duplicate text to the comment thread and make it hard to read.
 
 You (the assignee) should post comments regularly summarizing progress. The comment threads are your real estate and you are free to include updates as often as you find useful. Preliminary output, "notes to self," etc. are fine. No issue should be left for more than two weeks without a comment updating the status, even if the comment only says: "Have not done any work on this issue in the last week".
 
-If you have a question that requires input or attention from another lab member, you should write a comment, including an '@' reference, that makes clear exactly what input is needed. E.g., '@gentzkow, Where would you like me to store the data files?' Users should keep email notifications for '@' references turned on. Anyone who is not the assignee of an issue will assume by default that comments not @-referencing them do not require their attention.
+If you have a question that requires input or attention from another lab member, you should write a comment, including an '@' reference, that makes clear exactly what input is needed. E.g., '@hannesdatta, Where would you like me to store the data files?' Users should keep email notifications for '@' references turned on. Anyone who is not the assignee of an issue will assume by default that comments not @-referencing them do not require their attention.
 
 It is up to the you to judge the optimal time to request feedback from the reporter (or PIs on the project, etc.). You should usually not send results until you have spent some time making sure they are correct and make sense. When you do request feedback, you should provide a clear and concise summary making clear the situation and exactly what input you need. At the same time, you should not feel shy about requesting feedback when you are confident it will be efficient and valuable.
 
-If you have an important interaction about an issue outside of GitHub -- in person, over video chat, etc. -- add a comment to briefly summarize the content of that interaction and the conclusions reached. 
+If you have an important interaction about an issue outside of GitHub -- in person, over video chat, etc. -- add a comment to briefly summarize the content of that interaction and the conclusions reached.
 
 Issues are referenced by their Github issue number (e.g., "#5") when it is clear from context what repository the issue is in, or by the name of the repository plus the issue number (e.g., "news_trends #5") when it is not. Any reference to a Github issue in a comment thread, email, etc. should be hyperlinked to the issue itself. Note that Github does this automatically if you type "#" followed by a number in a Github issue thread.
 
@@ -79,9 +79,9 @@ Each task should have a final deliverable containing all relevant results. The f
   - A PDF or markdown file
   - A summary in the final comment in the issue thread
 
-The deliverable must be self-contained. It should usually begin with a concise summary of the task goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description. 
+The deliverable must be self-contained. It should usually begin with a concise summary of the task goal and the conclusions (e.g., answer to an empirical question), followed by supporting detail. A user should be able to learn all relevant results from the deliverable without looking back at the comment thread or task description.
 
-By default, we produce PDF / markdown deliverables inside the repository following the same rules we use to produce papers, slides, etc. Code and documents that are specific to the issue and that we will not want to carry forward in the repository after the issue is complete can be created in the issue [branch](https://github.com/gentzkow/ra-manual/wiki/Workflow#branch) and then deleted before merging back to master. Such files are normally placed in a separate subdirectory called `/issue/` at the top level of the repository. [Permanent links](https://help.github.com/articles/getting-permanent-links-to-files/) to deliverables in the `/issue/` subdirectory will continue to work even after the directory is deleted.
+By default, we produce PDF / markdown deliverables inside the repository following the same rules we use to produce papers, slides, etc. Code and documents that are specific to the issue and that we will not want to carry forward in the repository after the issue is complete can be created in the issue [branch](https://github.com/tilburgsciencehub/onboard/wiki/Workflow#branch) and then deleted before merging back to master. Such files are normally placed in a separate subdirectory called `/issue/` at the top level of the repository. [Permanent links](https://help.github.com/articles/getting-permanent-links-to-files/) to deliverables in the `/issue/` subdirectory will continue to work even after the directory is deleted.
 
 The deliverable must contain enough information that another user could replicate its results. For figures, tables, or other results produced by code, a user should be able to identify the relevant code and reproduce the output. This will usually be automatic when the output is produced inside the repository. For output produced by hand (e.g., literature reviews, manual calculations) the deliverable should include enough information about the steps performed that a user could have a decent shot at repeating them.
 
@@ -90,9 +90,9 @@ The deliverable must contain enough information that another user could replicat
 
 When an issue is complete, you should post a final summary comment and then close it. All closed issues must have one and only one summary comment. If changes made after the issue is closed (e.g., during peer review) require changes, you should edit the summary comment in place rather than creating a new one.
 
-The final comment should begin with "Summary" on the first line (usually in bold or title font). It must also include a brief (usually at most a couple of paragraphs) recap of what was accomplished in the issue. It must include a [revision-stable](https://help.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft). 
+The final comment should begin with "Summary" on the first line (usually in bold or title font). It must also include a brief (usually at most a couple of paragraphs) recap of what was accomplished in the issue. It must include a [revision-stable](https://help.github.com/en/github/managing-files-in-a-repository/getting-permanent-links-to-files) pointer to the deliverable -- usually a link along with additional information if needed (e.g., relevant page / table / figure numbers in the draft).
 
-At this point you will also normally open a [pull request](https://github.com/gentzkow/ra-manual/wiki/Workflow#pull-request) to peer review the issue and merge the issue branch back to master.
+At this point you will also normally open a [pull request](https://github.com/tilburgsciencehub/onboard/wiki/Workflow#pull-request) to peer review the issue and merge the issue branch back to master.
 
 
 ##  Prioritizing work
@@ -100,4 +100,3 @@ At this point you will also normally open a [pull request](https://github.com/ge
 By default, peer review takes priority over all open tasks, open tasks created earlier should take priority over tasks created later. In some cases we may give explicit instructions that override these defaults. If you are ever unsure about prioritization you should ask.
 
 All such rules are just a guideline. Using your time productively takes precedent over the priority ordering of tasks.
-      

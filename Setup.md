@@ -65,4 +65,8 @@ We use LyX as our front end LaTeX editor for most projects. Documentation is on 
 
 ### Blade and other Research Clusters
 
-Sometimes it would take too long to run an analysis on your own PC. Or maybe it's not powerful enough to withstand it at all. In such cases, you should use one of the many research clusters available at Tilburg University, like Blade. In the Appendices, you can find a guide on [how to set up Blade](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters).
+Sometimes it would take too long to run an analysis on your own PC. Or maybe it's not powerful enough to withstand it at all. In such cases, you should use one of the many research clusters or compute services available at Tilburg University, like Blade. In the Appendices, you can find a guide on [how to set up Blade](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters).
+
+### Make and other optional tools
+
+Some other tools may be needed depending on your project needs and level of automation. For instance, some workflows can be automated using [Make](https://tilburgsciencehub.com/get/make). If you're interested in pipeline automation using Make, we suggest you read [this tutorial](https://tilburgsciencehub.com/practice/pipeline-automation).

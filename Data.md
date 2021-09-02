@@ -7,9 +7,9 @@ The main principles we follow in storing data are summarized in chapter 5 of [Co
 ## Raw Data
 Raw data files must be stored in a raw data directory that follows specific rules. This is normally in the `/raw/` directory of a Github repository or in an analogous directory on Dropbox.
 
-**Every raw directory must have a detailed [`readme.md`](https://github.com/gentzkow/ra-manual/blob/master/docs/readme.md) file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data. 
+**Every raw directory must have a detailed [`readme.md`](https://github.com/tilburgsciencehub/onboard/blob/master/docs/readme.md) file** which includes the source of the data, when and how it was obtained, and other any information necessary to understand the provenance and meaning of the data.
 
-Codebooks, data use agreements, and other documentation should be placed in a `/docs/` subdirectory. 
+Codebooks, data use agreements, and other documentation should be placed in a `/docs/` subdirectory.
 
 We aim to store enough documentation in `readme.md` and `/docs/` that if we lost access to the original data source we would have everything we need to understand the data, reference it in a paper, and make sure we are adhering to the terms of our agreements.
 
@@ -17,7 +17,7 @@ Raw directories can contain code to perform preprocessing steps necessary to pro
 
 ## Storage
 
-We store small to medium sized data files that relate to a single project in our repositories either directly or using [Git LFS](https://github.com/gentzkow/ra-manual/wiki/Setup#git-large-file-storage-lfs).
+We store small to medium sized data files that relate to a single project in our repositories either directly or using [Git LFS](https://github.com/tilburgsciencehub/onboard/wiki/Setup#git-large-file-storage-lfs).
 * Diffable files (.txt, .csv, .R, .do, etc.) that are under 5 MB can be stored directly in Git
 * Non-diffable files (binaries, such as: .pdf, .dta, .rds, etc.) and diffable files over 5 MB should be stored using Git LFS
 
@@ -25,6 +25,12 @@ The total size of the files within the regular GitHub storage should not exceed 
 
 _It is important to remember that because github stores every commit, once a file is committed, its impact on repository size is permanent. Think very carefully before committing large files, especially large binaries--this is one of the few mistakes that cannot easily be undone in github._
 
-We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/gentzkow/ra-manual/wiki/Setup#dropbox) when possible, or occasionally in other large-scale storage locations.
+We store large data files and data that need to be shared across multiple projects on [Dropbox](https://github.com/tilburgsciencehub/onboard/wiki/Setup#research-drive) when possible, or occasionally in other large-scale storage locations.
 
 When tasks are completed, all related files should either completed (all files are clean, documented, and stored in shared locations ready for others to use them) or abandoned (all files deleted), but never left indefinitely in a half-finished state. At any given time, we should be able to wipe clean the storage on our local machines, scratch spaces, etc. with little or no substantive loss.
+
+## Documentation
+
+Ideally, your data description includes the very elaborate questions outlined in Datasheets for datasets by [Gebru, Timnit, et al. (2018)](https://arxiv.org/abs/1803.09010). We strongly refer you to the original paper, which explains in detail the seven key ingredients of a proper dataset documentation.
+
+We have reproduced these questions, and we recommend you to include those as a readme.txt, together with your datasets. You can find [our template here](https://tilburgsciencehub.com/document/new-data).
