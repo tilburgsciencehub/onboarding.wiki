@@ -8,7 +8,9 @@
 * Working on Code
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
-* [Working with data](https://github.com/tilburgsciencehub/onboard/wiki/Data)
+* Working with data
+  * [Access and storage](https://github.com/tilburgsciencehub/onboard/wiki/Data)
+  * [Confidentiality agreement](https://github.com/tilburgsciencehub/onboard/wiki/Confidentiality-agreement
 * [Working on papers & slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
 * [Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
 * [Releases](https://github.com/tilburgsciencehub/onboard/wiki/Releases)
