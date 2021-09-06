@@ -10,7 +10,7 @@
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
 * Working with data
   * [Access and storage](https://github.com/tilburgsciencehub/onboard/wiki/Data)
-  * [Confidentiality agreement](https://github.com/tilburgsciencehub/onboard/wiki/Confidentiality-agreement
+  * [Confidentiality agreement](https://github.com/tilburgsciencehub/onboard/wiki/Confidentiality-agreement)
 * [Working on papers & slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
 * [Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
 * [Releases](https://github.com/tilburgsciencehub/onboard/wiki/Releases)
