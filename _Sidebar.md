@@ -1,7 +1,7 @@
 ### RA Manual
 * [Introduction](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * [Setup](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
-* [SCRUM and Task Management](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
+* [Getting organized using Scrum](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
 * [GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
 * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
 * [Code](https://github.com/tilburgsciencehub/onboard/wiki/Code)
