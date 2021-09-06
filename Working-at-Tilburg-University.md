@@ -1,6 +1,6 @@
 Chance is that you're affiliated with Tilburg University in one way or the other.
 
-On this page, we gather some links and tips to help you manage Tilburg's intranet, and find what you want when you need it.
+On this page, we gather some links and tips to help you manage Tilburg's Intranet, and find what you want when you need it.
 
 If you're a new employee at Tilburg University, here's a collection of resources for you to get started on the Intranet: [Welcome new colleague - Tilburg University](https://www.tilburguniversity.edu/intranet/hr/new-employees).
 
