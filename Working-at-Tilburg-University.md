@@ -17,3 +17,5 @@ Some useful links:
 You receive a Tilburg University account and a password the moment you become an employee. Only when you change this password in the self-service portal will you have access to a large number of the university's digital services: [Self-service university account](https://www.tilburguniversity.edu/password)
 
 From now on, you can log on to your computer, and you can access Eduroam, the WIFI network you can use on our campus and worldwide at many other educational institutions.
+
+If you require access to more powerful computing services, read our [guide to the research clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters) available at Tilburg University.
