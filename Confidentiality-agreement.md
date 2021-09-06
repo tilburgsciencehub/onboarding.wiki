@@ -1,0 +1,3 @@
+While much of what we do at Tilburg Science Hub is developed open-source (i.e., publicly available on the internet), you may obtain access to confidential research data. If you do, we may require you to sign a non-disclosure agreement.
+
+If requested by your advisor, please [fill in and sign the NDA template][(NDA TiU-Student_TEMPLATE TiU disclosing EN 20210331.docx). Please then email this template to your advisor so it can be archived.
