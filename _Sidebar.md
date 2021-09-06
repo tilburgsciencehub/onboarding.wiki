@@ -1,4 +1,4 @@
-### RA Manual
+### Onboarding Manual
 * [Introduction](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * [Setup](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
 * Getting organized
