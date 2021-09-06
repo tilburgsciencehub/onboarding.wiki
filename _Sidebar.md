@@ -3,7 +3,7 @@
 * [Setup](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
 * Getting organized
   * [The Scrum Methodology](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
-  * [Working with GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
+  * [GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
 * Working on Code
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
