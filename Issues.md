@@ -1,4 +1,4 @@
-We manage our work using [Github Issues](https://guides.github.com/features/issues/). This allows us to organize and track what is happening on a project, and also provides a durable, replicable record of the work for future reference.
+We manage our work using [Github Issues](https://guides.github.com/features/issues/) (think of them as the tasks defined in your Scrum springs). This allows us to organize and track what is happening on a project, and also provides a durable, replicable record of the work for future reference.
 
 Every issue has a reporter (the person who created it) and should have one or more assignees (the person(s) who will execute it). The reporter chooses the assignee when the issue is created.
 
