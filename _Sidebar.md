@@ -1,12 +1,14 @@
 ### RA Manual
 * [Introduction](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * [Setup](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
-* [Getting organized using Scrum](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
-* [GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
-* [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
-* [Code](https://github.com/tilburgsciencehub/onboard/wiki/Code)
-* [Data](https://github.com/tilburgsciencehub/onboard/wiki/Data)
-* [Papers & Slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
+* Getting organized
+  * [The Scrum Methodology](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
+  * [Working with GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
+* Working on Code
+  * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
+  * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
+* [Working with data](https://github.com/tilburgsciencehub/onboard/wiki/Data)
+* [Working on papers & slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
 * [Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
 * [Releases](https://github.com/tilburgsciencehub/onboard/wiki/Releases)
 ---
