@@ -1,4 +1,4 @@
-Welcome to the Onboarding Wiki for members of the Tilburg Science Hub team (e.g., research assistants!).
+Welcome to the Onboarding Wiki for members of the Tilburg Science Hub team and their staff (e.g., research assistants, PhD students).
 
 __Please get started using the sidebar menu!__
 
