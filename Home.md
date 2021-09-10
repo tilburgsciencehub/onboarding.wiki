@@ -1,4 +1,4 @@
-Welcome to the Tilburg Science Hub | Onboarding Guide!
+__Welcome to the Tilburg Science Hub | Onboarding Guide!__
 
 This wiki contains valuable information on how the Tilburg Science Hub-Team collaborates on projects - both our core platform as well as empirical research projects.
 
