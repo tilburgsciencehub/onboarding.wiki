@@ -1,4 +1,5 @@
 We use Scrum - a simple framework for effective team collaboration - to manage the development of Tilburg Science Hub and any type of project, including academic research projects.
+
 ## Scrum in a nutshell
 
 ### Team members have different roles
