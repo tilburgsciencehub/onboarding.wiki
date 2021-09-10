@@ -2,8 +2,8 @@
 * [Introduction](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * [Setting up your computer](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
 * Getting organized
-  * [Using Scrum](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
-  * [GitHub Issues and Projects](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
+  * [Using Scrum & GitHub Projects](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
+  * [GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
   * [Working at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Working-at-Tilburg-University)
 * Working on Code
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
