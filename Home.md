@@ -13,4 +13,4 @@ __Please get started using the sidebar menu!__
 
 
 ***
-<sup>We thankfully acknowledge the [Gslab-econ RA Manual](https://github.com/gslab-econ/ra-manual/wiki), on the basis of which this Wiki has been started.</sup>
+<sup>We thankfully acknowledge the [Gslab-econ RA Manual](https://github.com/gslab-econ/ra-manual/wiki), on the basis of which this wiki has been started.</sup>
