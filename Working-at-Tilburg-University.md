@@ -26,4 +26,8 @@ Using your Tilburg University login, you can [make use of Zoom](https://zoom.us)
 ## Microsoft Teams for informal chats
 Tilburg University also uses teams. At Tilburg Science Hub, we mainly use Teams as a way to chat with one another. Please log on to Teams and send a message to your advisor(s); we'll then be able to add you to the right channels.
 
+# On campus
 
+Curious to see/preview who's in the office and who works from home? Staff associated with Tilburg University's Marketing Department can use this tool: [HyThere](https://tiu.nu/whoisin-marketing).
+
+Want to create a similar attendance tool for other schools? [Simply create your own team and share the link with team members!](https://hythere.io).
