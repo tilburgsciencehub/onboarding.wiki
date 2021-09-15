@@ -2,7 +2,7 @@
 * [Introduction](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * [Setting up your computer](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
 * Getting organized
-  * [Using Scrum & GitHub Projects](https://github.com/tilburgsciencehub/onboard/wiki/SCRUM)
+  * [Using Scrum & GitHub Projects](https://github.com/tilburgsciencehub/onboard/wiki/Scrum-&-GitHub-Projects)
   * [GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
   * [Working at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Working-at-Tilburg-University)
 * Working on Code
