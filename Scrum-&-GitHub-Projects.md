@@ -34,7 +34,7 @@ If you are a __Research Assistant__, please always keep track of the time you sp
 
 ## Weekly check-in meeting for RAs
 
-Each week we'll schedule a quick check-in meeting with all the RAs to see how things are going. Before the meeting, you're invited to send us the following via email, referring to the previous week:
+Each week we'll schedule a quick check-in meeting with all the RAs to see how things are going. Currently, we meet each __Wednesday at 16:00__ CET. Before the meeting, you're invited to send us the following via email, referring to the previous week:
 * RA work
   * Hours worked, broken out by GitHub project/issue
   * Main things you learned
@@ -42,6 +42,8 @@ Each week we'll schedule a quick check-in meeting with all the RAs to see how th
 * Other
   * How are classes going?
   * Is there anything else you would like to learn or work on?
+
+We ask all RAs to send us their logs (referring to the previous month) in .csv format by the first weekly check-in meeting on each month.
 
 ## More Scrum
 
