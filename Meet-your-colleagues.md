@@ -18,3 +18,9 @@ __RA pool:__
 |Bilge  |@tilburguniversity.edu   |https://   |   |   |
 
 
+__Friends & coauthors:__
+|Name   |E-mail   |GitHub handle   |   |    |
+|---|---|---|---|---|
+|Bart J. Bronnenberg   |bart.bronnenberg@tilburguniversity.edu   |https://github.com/   |   |   |
+|Max J. Pachali  |m.j.pachali@tilburguniversity.edu   |https://   |   |   |
+
