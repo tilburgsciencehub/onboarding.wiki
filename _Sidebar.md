@@ -5,6 +5,7 @@
   * [Using Scrum & GitHub Projects](https://github.com/tilburgsciencehub/onboard/wiki/Scrum-&-GitHub-Projects)
   * [GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
   * [Working at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Working-at-Tilburg-University)
+  * [Meet your colleagues](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
 * Working on Code
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
