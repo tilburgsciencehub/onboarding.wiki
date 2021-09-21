@@ -2,14 +2,19 @@ Tilburg Science Hub consists of our core platform, and a pool of various collabo
 
 Feel free to introduce yourself to new colleagues that you haven't met yet, and reach out for support.
 
-Core members: @Andrea, add links here pls
-- Hannes Datta
-- Tobias Klein
-- Andrea Antonacci
-- Pam Dupont
+__Core members:__ @Andrea, add links here pls
 
-RA pool:
-- Tameo
-- Bilge
-- [...]
+|Name   |E-mail   |GitHub handle   |   |    |
+|---|---|---|---|---|
+|Hannes Datta   |h.datta@tilburguniversity.edu   |https://github.com/hannesdatta   |   |   |
+|Tobias Klein  |t.j.klein@tilburguniversity.edu   |https://   |   |   |
+|Andrea Antonacci   |   |   |   |   |
+|Pam Dupont   |   |   |   |   |
+
+__RA pool:__
+|Name   |E-mail   |GitHub handle   |   |    |
+|---|---|---|---|---|
+|Tameo   |@tilburguniversity.edu   |https://github.com/   |   |   |
+|Bilge  |@tilburguniversity.edu   |https://   |   |   |
+
 
