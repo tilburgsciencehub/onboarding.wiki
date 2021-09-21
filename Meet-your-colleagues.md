@@ -6,10 +6,10 @@ __Core members:__ @Andrea, add links here pls
 
 |Name   |E-mail   |GitHub handle   |   |    |
 |---|---|---|---|---|
-|Hannes Datta   |h.datta@tilburguniversity.edu   |https://github.com/hannesdatta   |   |   |
-|Tobias Klein  |t.j.klein@tilburguniversity.edu   |https://   |   |   |
-|Andrea Antonacci   |   |   |   |   |
-|Pam Dupont   |   |   |   |   |
+|Hannes Datta   |h.datta@tilburguniversity.edu   |[@hannesdatta](https://github.com/hannesdatta)   |   |   |
+|Tobias Klein  |t.j.klein@tilburguniversity.edu   |[@kleintob](https://github.com/kleintob)  |   |   |
+|Andrea Antonacci   | a.d.antonacci@tilburguniversity.edu  | [@andreantonacci](https://github.com/andreantonacci)  |   |   |
+|Pam Dupont   | p.h.dupont@tilburguniversity.edu  | ---  |   |   |
 
 __RA pool:__
 |Name   |E-mail   |GitHub handle   |   |    |
