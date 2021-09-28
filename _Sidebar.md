@@ -1,12 +1,12 @@
 ### Onboarding Guide
 * [Home](https://github.com/tilburgsciencehub/onboard/wiki/Home)
 * [Our core values](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
-* [Setting up your computer](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
 * Getting organized
+  * [Setting up your computer](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
   * [Using Scrum & GitHub Projects](https://github.com/tilburgsciencehub/onboard/wiki/Scrum-&-GitHub-Projects)
-  * [GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
+  * [Writing meaningful GitHub Issues](https://github.com/tilburgsciencehub/onboard/wiki/Issues)
   * [Working at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Working-at-Tilburg-University)
-  * [Meet your colleagues](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
+  * [Meet your colleagues!](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
 * Working on Code
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
