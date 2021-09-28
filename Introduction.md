@@ -1,5 +1,5 @@
-# Our core values, and how you can get started, right now...
-
+# Our core values
+*or, how you can get started, right now...*
 
 ## We boost research efficiency, with open science tools
 
