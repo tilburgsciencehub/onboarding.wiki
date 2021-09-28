@@ -1,6 +1,6 @@
 ### Onboarding Guide
 * [Home](https://github.com/tilburgsciencehub/onboard/wiki/Home)
-* [Introduction](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
+* [Our core values](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * [Setting up your computer](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
 * Getting organized
   * [Using Scrum & GitHub Projects](https://github.com/tilburgsciencehub/onboard/wiki/Scrum-&-GitHub-Projects)
