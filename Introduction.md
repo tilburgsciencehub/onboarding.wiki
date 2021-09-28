@@ -25,6 +25,3 @@ We have collected a set of procedures we have found productive in organizing res
   * Don't have the time to follow the course? And are you unfamiliar with what GitHub is and how it can be used to collaborate? Then please take the [time to follow this interactive introduction to GitHub](https://lab.github.com/githubtraining/introduction-to-github). It's quite important you manage GitHub well, as essentially our entire project management and coding takes place on GitHub.
 - Discovered this amazing new tool or great code snippet that made your day? Share it with others & directly port it to our platform!
 
-Especially from Research Assistants, PhD students and collaborators, we expect the content to be carefully studied and applied faithfully.
-
-If you want to share your feedback, questions, and suggestions about this wiki, please reach out to us directly or via `tsh [at] tilburguniversity [dot] edu`.
