@@ -4,7 +4,8 @@ We have written this wiki to make your onboarding experience as smooth as possib
 
 We have collected a set of procedures we have found productive in organizing research projects. They are designed to be general enough to be used by the core team as well as outside researchers. The Wiki also helps you get more familiar with the various initiatives and resources provided by Tilburg University.
 
-## What you can do to get started
+## Our core values
+*and how you can get started, right now...*
 
 ### We boost research efficiency, with open science tools
 
