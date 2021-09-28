@@ -12,13 +12,14 @@ We recommend that anyone who will be working on our projects take the time to be
 - We use "Projects" on GitHub to brainstorm/keep track about new ideas/tasks/stuff to work on ("backlog"), and manage our current [Scrum-like sprint](https://tilburgsciencehub.com/learn/scrum) in "to do's", "in progress", and "done".
 
 Anyone who is new to Git / GitHub should start by reading the following GitHub guides:
+- [An Interactive Tutorial to using GitHub](https://lab.github.com/githubtraining/introduction-to-github)
 - [Get Started with Using Git and GitHub](https://tilburgsciencehub.com/learn/versioning)
 - [The Most Important Git Commands You Should Know](https://tilburgsciencehub.com/use/git-bash)
 
 Other valuable guides are:
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
 * [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
-* [Mastering Issues]
+* [Mastering Issues](https://guides.github.com/features/issues/)
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
 The book [Pro Git](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control) is a standard source of more detailed documentation. It provides a good practical reference for how to execute specific tasks. It is freely available online.
@@ -41,7 +42,7 @@ You can read more on [how to work with large files on GitHub here](https://tilbu
 
 ## Data
 
-We use a combination of different services for storing data.
+We use a combination of different services for storing data. Check with your colleagues on which data storage service they expect you to use.
 
 ### Research Drive
 
