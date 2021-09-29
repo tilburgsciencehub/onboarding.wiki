@@ -10,8 +10,10 @@
 
 ## We work agile
 
-- You're not alone! Actually, you've just joined an agile research team. We don't expect you to work in isolation, but encourage you to reach out to one another, ask for feedback, or tag each other on issues. A good place to start is to meet your colleagues (in person, or on Zoom). Set up short meetings to introduce yourself to the [Tilburg Science Hub team and the wider Tilburg Science Hub "family"](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues).
-
+- You're not alone! Actually, you've just joined an agile research team. We don't expect you to work in isolation, but encourage you to reach out to one another, ask for feedback, or tag each other on issues. 
+- A good place to start is to meet your colleagues (in person, or on Zoom). Set up short meetings to introduce yourself to the [Tilburg Science Hub team and the wider Tilburg Science Hub "family"](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues).
+- While you may be asked to work on an issue first, you can involve other members of the lab to help you solve it. Just tag members on the relevant GitHub issue.
+ 
 ## We learn new things. Every day.
 
 - Finally, you probably still need to develop your coding and collaboration skills before you can fully enjoy your work. Good places to start are:
