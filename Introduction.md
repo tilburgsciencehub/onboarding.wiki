@@ -3,14 +3,14 @@
 
 ## We boost research efficiency, with open science tools
 
-- Please familiarize yourself with our core platform, [**Tilburg Science Hub**](https://tilburgsciencehub.com). With Tilburg Science Hub, we provide tutorials, building blocks ("code snippets"), and examples so that researchers and students can professionalize their collaboration on empirical research projects. Why is that? Well, we realized that while much of the statistical methods that we commonly use *are* properly documented, there is not so much clarity about *how* we can work together efficiently. Tilburg Science Hub is trying to fill that void! 
-- In all that you do when working on projects, think about how you could contribute tutorials, building blocks ("code snippets"), or examples to Tilburg Science Hub.
+- Familiarize yourself with our core platform, [**Tilburg Science Hub**](https://tilburgsciencehub.com). We provide __tutorials, building blocks ("code snippets"), and examples__ so that researchers and students can __professionalize their collaboration__ on empirical research projects. Why is that? Well, we realized that while much of the statistical methods that we commonly use *are* properly documented, there is not so much clarity about *how* we can work together efficiently. Tilburg Science Hub is trying to fill that void! :arrow_right: [Take a tour of the platform now!](https://tilburgsciencehub.com)
+- In all that you do when working on projects, think about how you could __contribute__ tutorials, building blocks ("code snippets"), or examples to our platform. :arrow_right: [Read our contribution guide now](https://tilburgsciencehub.com/contribute).
 - Of course, we were not the first to think carefully about research efficiency. In fact, much of what we do at Tilburg Science Hub is inspired by [*Code and Data for the Social Sciences: A Practitioner's Guide*]
-(https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf). Make sure to read it!
+(https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf) and [Our path to better science in less time using open data science tools](https://www.nature.com/articles/s41559-017-0160). :arrow_right: Make sure to read both! [*Code and Data](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf), [Path to better science](https://www.nature.com/articles/s41559-017-0160).
 
 ## We work agile
 
-- You're not alone! Actually, you've just joined an agile research team. We don't expect you to work in isolation, but encourage you to reach out to one another, ask for feedback, or tag each other on issues. 
+- You're not alone! Actually, you've __just joined an agile research team__. We don't expect you to work in isolation, but encourage you to reach out to one another, ask for feedback, or tag each other on issues. 
 - A good place to start is to meet your colleagues (in person, or on Zoom). Set up short meetings to introduce yourself to the [Tilburg Science Hub team and the wider Tilburg Science Hub "family"](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues).
 - While you may be asked to work on an issue first, you can involve other members of the lab to help you solve it. Just tag members on the relevant GitHub issue.
  
