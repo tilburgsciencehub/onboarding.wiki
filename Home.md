@@ -1,20 +1,26 @@
-__Welcome to the Tilburg Science Hub | Onboarding Guide!__
+# Welcome to Tilburg Science Hub | Onboarding Guide!
 
 We have written this wiki to make your onboarding experience as smooth as possible. It contains valuable information on how the Tilburg Science Hub-Team collaborates on projects - both our [core platform](https://tilburgsciencehub.com) as well as empirical research projects supported by our lab.
 
-We have collected a set of procedures we have found productive in organizing research projects. They are designed to be general enough though to be used by the core team as well as outside researchers. The wiki also helps you get more familiar with the various initiatives and resources provided by Tilburg University.
+## Why onboarding?
 
-The wiki is mainly targeted at 
-- team members and co-authors,
-- staff and interested colleagues, and 
-- students. 
+With Tilburg Science Hub, we disseminate open science practices to the research and student community - at Tilburg and beyond. Our goal is to make research more reproducible *and* more efficient. 
 
-For example, use it as part of your onboarding experience when starting as a Research Assistant, PhD student, or thesis student in affiliated projects. Especially from Research Assistants, PhD students, and collaborators, we expect the content to be carefully studied and applied faithfully.
+Our approach is different from how you have organized your work before. Therefore, we ask you to invest in a couple of new skills and tools before you can fully enjoy working on projects. By the way, many of these skills and tools are [already featured on our core platform in the form of [tutorials, building blocks (code snippets), or examples](https://tilburgsciencehub.com). This wiki also helps you get more familiar with the various initiatives and resources provided by Tilburg University.
+
+## Getting started
+
+Are you a
+- team member and co-author (e.g., research assistant, Ph.D. student),
+- interested colleague, or 
+- student (e.g., thesis student)?
+
+__Then please get started using the sidebar menu!__
+ 
+## Feedback?
 
 If you want to share your feedback, questions, and suggestions about this wiki, please reach out to us directly or via `tsh [at] tilburguniversity [dot] edu`.
 
-__Please get started using the sidebar menu!__
-
 
 ***
-<sup>We thankfully acknowledge the [Gslab-econ RA Manual](https://github.com/gslab-econ/ra-manual/wiki), on the basis of which this wiki has been started.</sup>
+<sup>We thankfully acknowledge the [Gslab-econ RA Manual](https://github.com/gslab-econ/ra-manual/wiki) and the [Whitaker Lab](https://github.com/WhitakerLab/Onboarding), on the basis of which this wiki has been started.</sup>
