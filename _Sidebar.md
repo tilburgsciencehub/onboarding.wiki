@@ -20,6 +20,7 @@
 * [Autofilling Values](https://github.com/tilburgsciencehub/onboard/wiki/Autofilling-Values)
 * [IT Support](https://github.com/tilburgsciencehub/onboard/wiki/IT-Support)
 * [Blade and Research Clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters)
+* [Preparing for the weekly RA meetings](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings)
 * Style Guides
     - [Papers](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
     - [Python](https://github.com/tilburgsciencehub/onboard/wiki/Python)
