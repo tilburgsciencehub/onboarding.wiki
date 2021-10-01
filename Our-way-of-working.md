@@ -16,7 +16,8 @@ __Our key tools are:__
 - Kanban-style project boards to prioritize Issues
     - ➡️ [check out the project board of Tilburg Science Hub here](https://github.com/tilburgsciencehub/onboard/projects/1)
 
-Finally, if Scrum is new to you, please [familiarize yourself with it here](https://tilburgsciencehub.com/learn/scrum)
+Finally, if Scrum is new to you, please [familiarize yourself with it here](https://tilburgsciencehub.com/learn/scrum). This is also a fantastic, Scrum-inspired book: ["Grip - Het Geheim van Slim Werken" (NL)](https://www.bol.com/nl/nl/f/grip/9200000095526264/).
+
 
 ## Our meetings
 
@@ -50,6 +51,10 @@ The Core Team, which coordinates the entire project (i.e., everything that Tilbu
 - **During the sprint** (in our case a two-week period), team members complete the tasks selected by the product owners from the product backlog.
 - In addition to regular sprint meetings, the core team meets for a brief “**WOW meeting**” (max. 15 minutes) to discuss the past week’s successes: basically, anything we have achieved and are very proud of sharing with the team. This helps us stay connected and positive!
 
-## More Scrum
+## Communication
 
-- Check out this fantastic application of Scrum-like methodology is explained in ["Grip - Het Geheim van Slim Werken" (NL)](https://www.bol.com/nl/nl/f/grip/9200000095526264/).
+### Use Zoom for video calls
+Using your Tilburg University login, you can [make use of Zoom](https://zoom.us) for setting up calls with colleagues or external parties. Please use the "SSO" login option, and use `tilburguniversity` as the domain ("`tilburguniversity.zoom.us`").
+
+### Use Microsoft Teams for informal chats
+Tilburg University also uses Microsoft Teams. At Tilburg Science Hub, we mainly use Teams as a way to chat with one another. Please log on to Teams and send a message to your advisor(s); we'll then be able to add you to the right channels.
