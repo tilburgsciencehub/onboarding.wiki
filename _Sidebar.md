@@ -2,8 +2,8 @@
 * [Home](https://github.com/tilburgsciencehub/onboard/wiki/Home)
 * [Our core values](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * Getting organized
-  * [Setting up your computer](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
   * [Our Way of Working](https://github.com/tilburgsciencehub/onboard/wiki/Our-way-of-working)
+  * [Setting up your computer](https://github.com/tilburgsciencehub/onboard/wiki/Setup)
   * [Working at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Working-at-Tilburg-University)
   * [Meet your colleagues!](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
 * Working on Code
