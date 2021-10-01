@@ -1,6 +1,10 @@
-Tilburg Science Hub consists of our core platform, and a pool of various collaborators across different schools and Universities. 
+# Meet your colleagues
+
+Tilburg Science Hub consists of our core platform and a pool of various collaborators across different schools and Universities. 
 
 Feel free to introduce yourself to new colleagues that you haven't met yet, and reach out for support.
+
+__If you're new to Tilburg Science Hub, you can add your name and contact details in this list.__
 
 __Core members:__ 
 
