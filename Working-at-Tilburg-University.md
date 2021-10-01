@@ -20,14 +20,6 @@ From now on, you can log on to your computer, and you can access Eduroam, the Wi
 
 If you require access to more powerful computing services, read our [guide to the research clusters at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters).
 
-# Communication
-
-## Zoom for video calls
-Using your Tilburg University login, you can [make use of Zoom](https://zoom.us) for setting up calls with colleagues or external parties. Please use the "SSO" login option, and use `tilburguniversity` as the domain ("`tilburguniversity.zoom.us`").
-
-## Microsoft Teams for informal chats
-Tilburg University also uses teams. At Tilburg Science Hub, we mainly use Teams as a way to chat with one another. Please log on to Teams and send a message to your advisor(s); we'll then be able to add you to the right channels.
-
 # On campus
 
 Curious to see/preview who's in the office and who works from home? Staff associated with Tilburg University's Marketing Department can use this tool: [HyThere](https://tiu.nu/whoisin-marketing).
