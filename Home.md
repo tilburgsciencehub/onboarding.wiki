@@ -6,7 +6,7 @@ We have written this wiki to make your onboarding experience as smooth as possib
 
 ## Why onboarding?
 
-With Tilburg Science Hub, we disseminate open science practices to the research and student community - at Tilburg and beyond. Our goal is to make research more reproducible *and* more efficient. [Take a tour of the website!](https://tilburgsciencehub.com/tour) 
+With Tilburg Science Hub, we disseminate open science practices to the research and student community - at Tilburg and beyond. Our goal is to make research more reproducible *and* more efficient. [Take a tour of Tilburg Science Hub now!](https://tilburgsciencehub.com/tour) 
 
 Our approach is different from how you have organized your work before. Therefore, we ask you to invest in a couple of new skills and tools before you can fully enjoy working on projects. By the way, many of these skills and tools are [already featured on our core platform in the form of [tutorials, building blocks (code snippets), or examples](https://tilburgsciencehub.com). This wiki also helps you get more familiar with the various initiatives and resources provided by Tilburg University.
 
