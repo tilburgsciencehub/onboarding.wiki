@@ -2,6 +2,8 @@
 
 We have written this wiki to make your onboarding experience as smooth as possible. It contains valuable information on how the Tilburg Science Hub-Team collaborates on projects - both our [core platform](https://tilburgsciencehub.com) as well as empirical research projects supported by our lab.
 
+<img src="https://tilburgsciencehub.com/img/coding.svg" width="300">
+
 ## Why onboarding?
 
 With Tilburg Science Hub, we disseminate open science practices to the research and student community - at Tilburg and beyond. Our goal is to make research more reproducible *and* more efficient. [Take a tour of the website!](https://tilburgsciencehub.com/tour) 
