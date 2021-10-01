@@ -33,3 +33,7 @@ We would like to stress that our way of working may be different from what you'r
 - Recall that issues need to be very concrete (solve this concrete problem, do this concrete thing), for instance: “create folder structure”, “put raw data in the right place”, “write first version of build.do”, “set up make”, “write first version of analyze.do to produce simple summary stats”, “add regressions of a on b to analyze.do”.
 - The instructions should also share advice on how RAs can do the things, for instance by pointing them to resources or giving them instructions on how to look for what they need (you need to google “ab cd” in order to get started; (“look at this example code to see what I mean: …”, “look at this paper which has used the same data for some instructions on how to construct variables”, etc.)
 - It is generally a good idea to provide starter code or pseudo code to convey the idea of what one wants: “program up a procedure that does this: … add pseudo-code … taking into account this that etc.
+
+## Your RAs are not alone!
+- your RAs have regular lab meetings with team members of Tilburg Science Hub
+- [check our core values](https://github.com/tilburgsciencehub/onboarding/wiki/Introduction) to understand our approach of getting work done
