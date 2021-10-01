@@ -27,11 +27,10 @@ Each week, we'll schedule a quick check-in meeting with all the RAs to see how t
 
 Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
 
-We ask all RAs to send us their logs (referring to the previous month) in .csv format by the first weekly check-in meeting each month.
-
 __IMPORTANT:__
 
-If you are a __Research Assistant__, please always keep track of the time you spend working. We suggest you use a time tracking app for that, for instance [Clockify](https://clockify.me) or [Tyme App](https://www.tyme-app.com/en/).
+- If you are a __Research Assistant__, please always keep track of the time you spend working. We suggest you use a time tracking app for that, for instance [Clockify](https://clockify.me) or [Tyme App](https://www.tyme-app.com/en/).
+- Please send us your logs (referring to the previous month) in `.csv` format by the first weekly check-in meeting each month.
 
 ## Tilburg Science Hub Core Team
 
