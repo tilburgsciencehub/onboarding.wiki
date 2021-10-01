@@ -1,6 +1,13 @@
-The following are the core tools we use in our projects. Individual GitHub repositories document their own requirements, including specific modules or libraries as well as software not listed here.
+# Setting up your computer
+
+The following are the core tools we use in our projects. 
 
 We recommend that anyone who will be working on our projects take the time to become familiar with GitHub and Git, as well as any of the other tools they will be using actively. We expect RAs to be proficient in all of the core tools.
+
+__Individual GitHub repositories document their own requirements, including specific modules or libraries as well as software not listed here.__
+
+<img src="https://tilburgsciencehub.com/img/build%20product.svg" width="300">
+
 
 ## Collaboration and Coding
 
@@ -114,3 +121,7 @@ Some other tools may be needed depending on your project needs and level of auto
 ### Tilburg University's Blade 
 
 Sometimes it would take too long to run an analysis on your own PC. Or maybe it's not powerful enough to withstand it at all. In such cases, you should use one of the many research clusters or compute services available at Tilburg University, like Blade. In the Appendices, you can find a guide on [how to set up Blade](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters).
+
+### Research Cloud
+
+For other projects, we make use of Research Cloud. Read [here about what it is, and how to use it](https://tilburgsciencehub.com/configure/research-cloud).
