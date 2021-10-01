@@ -17,9 +17,10 @@
 * [Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
 * [Releases](https://github.com/tilburgsciencehub/onboard/wiki/Releases)
 ---
+#### for external researchers/co-authors
 * [Onboarding for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
 ---
-### Appendices
+#### Appendices
 * [Autofilling Values](https://github.com/tilburgsciencehub/onboard/wiki/Autofilling-Values)
 * [IT Support](https://github.com/tilburgsciencehub/onboard/wiki/IT-Support)
 * [Blade and Research Clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters)
