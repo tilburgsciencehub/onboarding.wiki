@@ -4,6 +4,8 @@ The RA Pool at Tilburg Science Hub supports researchers at Tilburg School of Eco
 
 We would like to stress that our way of working may be different from what you're used to, so we ask for your time to familiarize yourself with it.
 
+<img src="https://tilburgsciencehub.com/img/success.svg" width="300">
+
 ## Leading principles
 
 - The academic has an overview and a clear idea on what the final product should look like.
