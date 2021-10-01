@@ -4,21 +4,19 @@ At Tilburg Science Hub, we use an adaptation of the __Scrum methodology__. Scrum
 
 <img src="https://tilburgsciencehub.com/img/teaching.svg" width="300">
 
-__Our key tools are:__
-- GitHub Repositories (for each project, like our core platform, but also for each research project)
-    - ➡️ [check out the repository for our core platform here](https://github.com/tilburgsciencehub/website) 
-- GitHub Issues, that clearly define manageable tasks and assign team members to it.
-    - ➡️ [read now about writing good issues that get the job done](https://tilburgsciencehub.com/write/issues) 
-- Kanban-style project boards to prioritize Issues
-    - ➡️ [check out the project board of Tilburg Science Hub here](https://github.com/tilburgsciencehub/onboard/projects/1)
-
 ## Getting more familiar with our way of working
 
 Our way of working may be different from what you've been used to. Therefore, it's important you take the time to get familiar with it. Don't worry if you find it hard at the beginning, the team will eventually help you transition to this new way of getting your work done.
 
-We recommend you
-- [familiarize yourself with Scrum](https://tilburgsciencehub.com/learn/scrum), and
-- [learn how to write or work on issues](https://tilburgsciencehub.com/write/issues) 
+__Our key tools are:__
+- GitHub Repositories (for each project, like our core platform, but also for each research project)
+    - ➡️ [check out the repository for our core platform here](https://github.com/tilburgsciencehub/website) 
+- GitHub Issues, that clearly define manageable tasks and assign team members to it.
+    - ➡️ [learn now how to write good issues, and work on them to get the job done](https://tilburgsciencehub.com/write/issues) 
+- Kanban-style project boards to prioritize Issues
+    - ➡️ [check out the project board of Tilburg Science Hub here](https://github.com/tilburgsciencehub/onboard/projects/1)
+
+Finally, if Scrum is new to you, please [familiarize yourself with it here](https://tilburgsciencehub.com/learn/scrum)
 
 ## Our meetings
 
