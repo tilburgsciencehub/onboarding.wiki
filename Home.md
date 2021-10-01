@@ -14,7 +14,7 @@ Our approach is different from how you may have organized your work before. We a
 
 Are you a team member (e.g., Research Assistant), Ph.D. student and/or co-author, interested colleague or student? 
 
-__Then please get started using the sidebar menu!__
+➡️ __Please get started using the sidebar menu!__
  
 ## Feedback?
 
