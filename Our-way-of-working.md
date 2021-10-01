@@ -25,16 +25,7 @@ Finally, if Scrum is new to you, please [familiarize yourself with it here](http
 
 Each week, we'll schedule a quick check-in meeting with all the RAs to see how things are going. Currently, we meet each __Wednesday at 16:00__ CET. 
 
-Before the meeting, you're invited to send us the following via email, referring to the previous week:
-
-* RA work
-  * Hours worked, broken out by GitHub project/issue
-  * Main things you learned
-  * Anything you're finding frustrating or would like us to know or change
-  * Let's talk about which part of your work can be ported to https://tilburgsciencehub.com (e.g., as a tutorial, building block, or example)
-* Other
-  * How are classes going?
-  * Is there anything else you would like to learn or work on?
+Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
 
 We ask all RAs to send us their logs (referring to the previous month) in .csv format by the first weekly check-in meeting each month.
 
