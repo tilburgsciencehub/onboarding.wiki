@@ -12,9 +12,9 @@ Our approach is different from how you may have organized your work before. We a
 
 ## Getting started
 
-Are you a team member (e.g., Research Assistant), Ph.D. student and/or co-author, interested colleague or student? 
+Are you a team member (e.g., Research Assistant), Ph.D. student and/or co-author, or student? ➡️ __Please get started using the sidebar menu!__
 
-➡️ __Please get started using the sidebar menu!__
+Are you a researcher or co-author? ➡️ See our [quick start-up guide for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
  
 ## Feedback?
 
