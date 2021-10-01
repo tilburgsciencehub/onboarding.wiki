@@ -12,16 +12,13 @@ Our approach is different from how you may have organized your work before. We a
 
 ## Getting started
 
-Are you a
-- team member and co-author (e.g., research assistant, Ph.D. student),
-- interested colleague, or 
-- student (e.g., thesis student)?
+Are you a team member (e.g., Research Assistant), Ph.D. student and/or co-author, interested colleague or student? 
 
 __Then please get started using the sidebar menu!__
  
 ## Feedback?
 
-If you want to share your feedback, questions, and suggestions about this wiki, please reach out to us directly or via `tsh [at] tilburguniversity [dot] edu`.
+If you want to share your feedback, questions, and suggestions about this wiki, please reach out to us directly or via `tsh [at] tilburguniversity [dot] edu`. As a member of the Tilburg Science Hub team, you can edit these pages yourself!
 
 
 ***
