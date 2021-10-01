@@ -1,4 +1,4 @@
-# Our Way of Working
+# Our way of working
 
 At Tilburg Science Hub, we use an adaptation of the __Scrum methodology__. Scrum is a simple framework for effective team collaboration. We use it to manage the development of our core platform as well as any type of project (including academic research projects).
 
