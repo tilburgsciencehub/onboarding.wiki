@@ -8,6 +8,10 @@ __Individual GitHub repositories document their own requirements, including spec
 
 <img src="https://tilburgsciencehub.com/img/build%20product.svg" width="300">
 
+## Communication
+
+- Please install Microsoft Teams (log in with your `@tilburguniversity.edu` email address)
+- Please install Zoom (log in with the domain `tilburguniversity.zoom.us`; you will then be redirected to the Tilburg University login page).
 
 ## Collaboration and Coding
 
