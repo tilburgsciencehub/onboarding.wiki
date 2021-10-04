@@ -12,8 +12,8 @@ We would like to stress that our way of working may be different from what you'r
 - The academic maintains a (private or public) GitHub repository and invites members of the RA pool as contributors
 - The academic sets up a project board with the columns "backlog", "to do", "in progress", "done".
 - The academic then initiates the following (repeating) workflow:
-  - The academic writes Issues on GitHub (check out [this building block on how to write good issues](https://tilburgsciencehub.com/write/issues)
-  - The academic prioritizes issues, by adding (and then sorting them) in the backlog column of the project
+  - The academic writes Issues on GitHub (check out [this building block on how to write good issues](https://tilburgsciencehub.com/write/issues))
+  - The academic prioritizes issues, by adding (and then sorting them) in the backlog column of the project (see also [here](https://tilbrugsciencehub/use/projectboard))
   - The academic meets with the RAs, to discuss which issues move to the "to do column"
   - The RAs independently work on the issues and indicate their status on the project board (e.g., move to "in progress" or "done"). Any communication is kept on GitHub exclusively (i.e., in the issues)
   - The academic meets with the RAs and reviews the board: what has been done? what's still in progress (and why?), and what (potentially new items) move from the backlog to the to-do list.
