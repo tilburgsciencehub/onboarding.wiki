@@ -6,8 +6,7 @@ Please prepare an answer to these questions before the meeting, and put them on 
 ```
 #### Who did you help this week?
 
-Replace this text with a one/two sentence description of who you helped this week and how.
-
+Replace this text with a one/two-sentence description of who you helped this week and how.
 
 #### Who helped you this week?
 
