@@ -31,3 +31,4 @@
     - [Stata](https://github.com/tilburgsciencehub/onboard/wiki/Stata)
     - [C](https://github.com/tilburgsciencehub/onboard/wiki/C)
 * [Mothballing Projects](https://github.com/tilburgsciencehub/onboard/wiki/Mothball)
+* [Useful Links and Resources](https://github.com/tilburgsciencehub/onboarding/wiki/Useful-links-and-resources)
