@@ -1,5 +1,7 @@
 # Preparing for the RA meetings
 
+Weekly meetings are held on Mondays from 16:30 pm to 16:45 pm.
+
 Please prepare an answer to these questions before the meeting, and put them on the "RA Pool" teams page.
 
 
