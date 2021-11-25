@@ -1,5 +1,7 @@
 A *[mothballed](http://npic.orst.edu/images/mothballNN.gif)* repository refers to a repository where no further active work is expected but the repository is kept in a condition such that work can readily begin again. To mothball a repository, confirm all of the following requirements have been satisfied. During this process, you are welcome to reach out to previous comment makers if you need their input to satisfy the mothballing requirements.
 
+Information on mothball repositories  can be found on the [Tilburg Science Hub page](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/mothball/).
+
 ### Requirements
 
 1. All current issues have been closed with clear deliverables (if the issue was complete) or clear summaries of what was done / not done (if the issue was incomplete).
