@@ -1,4 +1,4 @@
-Information on Autofilling values is currently on the [Tilburg Science Hub page](https://tilburgsciencehub.com/building-blocks/automate-and-execute-your-work/automate-your-workflow/autofilling-values/)
+Information on Autofilling values is currently on the [Tilburg Science Hub page](https://tilburgsciencehub.com/building-blocks/automate-and-execute-your-work/automate-your-workflow/autofilling-values/).
 ## Hard-coded values
 
 To facilitate reproducibility, figures and tables should always be generated programmatically and never include hard-coded values. The `tablefill` package of `gslab_make` is a useful tool to help create complex tables.
