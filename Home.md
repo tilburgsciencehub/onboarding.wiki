@@ -1,6 +1,6 @@
 # Welcome to Tilburg Science Hub | Onboarding Guide!
 
-We have written this wiki to make your onboarding experience as smooth as possible. It contains valuable information on how the Tilburg Science Hub-Team collaborates on projects - both our [core platform](https://tilburgsciencehub.com) as well as empirical research projects supported by our lab.
+We have written this wiki to make your onboarding experience as smooth as possible. It contains valuable information on how the Tilburg Science Hub-Team collaborates on projects - both our [core platform](https://tilburgsciencehub.com) as well as research & teaching projects supported by our lab.
 
 <img src="https://tilburgsciencehub.com/img/coding.svg" width="300">
 
