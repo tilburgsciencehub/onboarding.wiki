@@ -1,9 +1,9 @@
 The main principles we follow in writing code are summarized in [this Building Block](https://tilburgsciencehub.com/write/good-code) and the document [Code and Data for the Social Sciences](http://web.stanford.edu/~gentzkow/research/CodeAndData.pdf). See especially the Code Style appendix and chapters 1, 2, 6, and 7.
 
-Language-specific style guides are in the appendix to this RA manual:
-* [Python](https://github.com/tilburgsciencehub/onboard/wiki/Python)
-* [R](https://github.com/tilburgsciencehub/onboard/wiki/R)
-* [Stata](https://github.com/tilburgsciencehub/onboard/wiki/Stata)
+Language-specific style guides can be found in the following pages from the TSH website:
+* [Python](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/python-coding-style/)
+* [R](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/r-code-style/)
+* [Stata](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/stata-code-style/)
 * [C](https://github.com/tilburgsciencehub/onboard/wiki/C)
 
 We store code in git repositories. 
