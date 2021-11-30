@@ -2,7 +2,7 @@ By default, we follow the [Github Flow](https://guides.github.com/introduction/f
 
 In some cases we may use simpler workflows -- for example skipping the branch/merge steps and just committing directly to `master`. See the [Exceptions](https://github.com/tilburgsciencehub/onboard/wiki/Workflow#exceptions-to-standard-workflow) section below.
 
-More on this page is also available on the this [Tilburg Science Hub page](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/mothball/).
+More on this page is also available on the this [Tilburg Science Hub page](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/github-workflow/).
 
 ## Branch
 
@@ -65,3 +65,8 @@ Separately, for some projects / repositories we may decide to use a simplified w
 **No pull request:** It is permissible to skip the step of creating a pull request if an issue does not require pull review and no changes will be merged back to the master branch.
 
 **No peer review:** It is permissible to skip the peer review step when the assignee is confident the output is correct and the issue involves no changes or only minor changes to code that is being merged back to the repository.
+
+
+## Appendices
+- [Mothball repositories](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/mothball/)
+
