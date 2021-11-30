@@ -29,8 +29,9 @@ Before the meeting, please send us an email with ➡️ [your meeting preparatio
 
 __IMPORTANT:__
 
-- If you are a __Research Assistant__, please always keep track of the time you spend working. We suggest you use a time tracking app for that, for instance [Clockify](https://clockify.me) or [Tyme App](https://www.tyme-app.com/en/).
-- Please send us your logs (referring to the previous month) in `.csv` format by the first weekly check-in meeting each month.
+- If you are a __Research Assistant__, please always keep track of the time you spend working using [Clockify](https://clockify.me). Please do that whenever you work on projects related to our lab. Allocate your timing to one of the projects on Clockify, and add a brief note of what exactly you have worked on. No need to use tags for now. Also, let’s make all hours non-billable.
+- We have to invite you to join our workspace on Clockify - not having revceived an invite? Get in touch with a member of the core team, and also check [this FAQ](https://clockify.me/help/faq/received-invitation-cant-join-team).
+- More instructions here: https://youtu.be/R_SupqwTE58 (you can directly go to 9:23 for the timer option and 11:15 for the manual model).
 
 ## Tilburg Science Hub Core Team
 
