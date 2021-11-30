@@ -27,6 +27,5 @@
 * Style Guides
     - [Papers](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
     - [C](https://github.com/tilburgsciencehub/onboard/wiki/C)
-* [Mothballing Projects](https://github.com/tilburgsciencehub/onboard/wiki/Mothball)
 * [Useful Links and Resources](https://github.com/tilburgsciencehub/onboarding/wiki/Useful-links-and-resources)
 * [Technical Maintenance](https://github.com/tilburgsciencehub/maintainer-handbook/wiki)
