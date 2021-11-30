@@ -1,6 +1,7 @@
 ### Onboarding Guide
 #### for team members
 * [Home](https://github.com/tilburgsciencehub/onboard/wiki/Home)
+* [Our organization](https://github.com/tilburgsciencehub/onboard/wiki/Our-organization)
 * [Our core values](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
 * Getting organized
   * [Our Way of Working](https://github.com/tilburgsciencehub/onboard/wiki/Our-way-of-working)
