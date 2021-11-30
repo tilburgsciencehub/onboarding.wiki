@@ -26,4 +26,4 @@ Plots should always be exported in a high quality format such as EPS or PDF. To 
 
 ## Appendices
 * [Paper Style Guide](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
-* [Autofilling Values in Papers](https://github.com/tilburgsciencehub/onboard/wiki/Autofilling-Values)
+* [Autofilling Values in Papers](https://tilburgsciencehub.com/building-blocks/automate-and-execute-your-work/automate-your-workflow/autofilling-values/)
