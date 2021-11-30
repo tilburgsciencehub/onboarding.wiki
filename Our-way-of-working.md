@@ -14,7 +14,7 @@ __Our key tools are:__
 - GitHub Issues, that clearly define manageable tasks and assign team members to it.
     - ➡️ [learn now how to write good issues, and work on them to get the job done](https://tilburgsciencehub.com/write/issues) 
 - Kanban-style project boards to prioritize Issues
-    - ➡️ [check out the project board of Tilburg Science Hub here](https://github.com/tilburgsciencehub/onboard/projects/1)
+    - ➡️ [check out the project board of Tilburg Science Hub here](https://github.com/orgs/tilburgsciencehub/projects/3/)
 
 Finally, if Scrum is new to you, please [familiarize yourself with it here](https://tilburgsciencehub.com/learn/scrum). This is also a fantastic, Scrum-inspired book: ["Grip - Het Geheim van Slim Werken" (NL)](https://www.bol.com/nl/nl/f/grip/9200000095526264/).
 
