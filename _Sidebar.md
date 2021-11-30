@@ -21,15 +21,11 @@
 * [Onboarding for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
 ---
 ### Appendices
-* [Autofilling Values](https://github.com/tilburgsciencehub/onboard/wiki/Autofilling-Values)
 * [IT Support](https://github.com/tilburgsciencehub/onboard/wiki/IT-Support)
 * [Blade and Research Clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters)
 * [Preparing for the weekly RA meetings](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings)
 * Style Guides
     - [Papers](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
-    - [Python](https://github.com/tilburgsciencehub/onboard/wiki/Python)
-    - [R](https://github.com/tilburgsciencehub/onboard/wiki/R)
-    - [Stata](https://github.com/tilburgsciencehub/onboard/wiki/Stata)
     - [C](https://github.com/tilburgsciencehub/onboard/wiki/C)
 * [Mothballing Projects](https://github.com/tilburgsciencehub/onboard/wiki/Mothball)
 * [Useful Links and Resources](https://github.com/tilburgsciencehub/onboarding/wiki/Useful-links-and-resources)
