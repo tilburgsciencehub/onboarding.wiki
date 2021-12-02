@@ -8,15 +8,14 @@
   * [Setting up your computer](https://github.com/tilburgsciencehub/onboarding/wiki/Setting-up-your-computer)
   * [Working at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Working-at-Tilburg-University)
   * [Meet your colleagues!](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
-* Working on Code
+* Working on Empirical Projects
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
-* Working with data
   * [Access and storage](https://github.com/tilburgsciencehub/onboard/wiki/Data)
   * [Confidentiality agreement (NDA)](https://github.com/tilburgsciencehub/onboard/wiki/Confidentiality-agreement)
-* [Working on papers & slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
-* [Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
-* [Releases](https://github.com/tilburgsciencehub/onboard/wiki/Releases)
+  * [Working on papers & slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
+  * [Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
+  * [Releases](https://github.com/tilburgsciencehub/onboard/wiki/Releases)
 #### for external researchers/co-authors
 * [Onboarding for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
 ---
