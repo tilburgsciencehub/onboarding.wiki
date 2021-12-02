@@ -4,7 +4,6 @@ Language-specific style guides can be found in the following pages from the TSH 
 * [Python](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/python-coding-style/)
 * [R](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/r-code-style/)
 * [Stata](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/stata-code-style/)
-* [C](https://github.com/tilburgsciencehub/onboard/wiki/C)
 
 We store code in git repositories. 
 
