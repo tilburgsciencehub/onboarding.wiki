@@ -14,7 +14,7 @@
   * [Data access and storage](https://github.com/tilburgsciencehub/onboard/wiki/Data)
   * [Confidentiality agreement (NDA)](https://github.com/tilburgsciencehub/onboard/wiki/Confidentiality-agreement)
   * [Working on papers & slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
-  * [Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
+  * [Releases and Production](https://github.com/tilburgsciencehub/onboard/wiki/Production)
 #### for external researchers/co-authors
 * [Onboarding for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
 ---
