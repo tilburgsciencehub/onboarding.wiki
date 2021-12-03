@@ -1,4 +1,8 @@
-## Overview
+## Export repositories with Github Releases
+
+Whenever you want to export all or part of a repository that you want to be able to access for some downstream use, we use Github Releases. Go to the following [TSH page](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/releases/) for more information.
+
+## Production: Overview
 
 Whenever we get ready to circulate or submit a draft of a paper, the tasks below need to be done. Some general notes:
 
