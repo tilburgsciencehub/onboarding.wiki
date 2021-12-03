@@ -1,7 +1,7 @@
 # Preparing for the RA meetings
 
 
-Please prepare an answer to these questions before the meeting, and put them on the "RA Pool" teams page.
+Please prepare an answer these questions before the meeting, and put them on the "RA Pool" teams page.
 
 
 ```
