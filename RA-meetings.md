@@ -1,6 +1,5 @@
 # Preparing for the RA meetings
 
-Weekly meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTdiZjY4MTctNDQ3Ny00NTQwLWFjNzItODY4OTUzOGIwYzQ0%40thread.v2/0?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22c4c328a3-5250-4a98-89c2-cd3fa4ffd536%22%7d) on Mondays from 16:30 pm to 16:45 pm.
 
 Please prepare an answer to these questions before the meeting, and put them on the "RA Pool" teams page.
 
