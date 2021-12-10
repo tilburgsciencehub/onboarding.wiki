@@ -18,10 +18,10 @@
 #### for external researchers/co-authors
 * [Onboarding for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
 ---
-### Appendices
+### Appendices and Links
 * [IT Support](https://github.com/tilburgsciencehub/onboard/wiki/IT-Support)
 * [Blade and Research Clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters)
 * [Preparing for the weekly RA meetings](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings)
 * [Papers](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
-* [Useful Links and Resources](https://github.com/tilburgsciencehub/onboarding/wiki/Useful-links-and-resources)
+* [Google Analytics](https://datastudio.google.com/s/rLMLOM_NREM)
 * [Technical Maintenance](https://github.com/tilburgsciencehub/maintainer-handbook/wiki)
