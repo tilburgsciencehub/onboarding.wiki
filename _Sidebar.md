@@ -1,5 +1,5 @@
 ### Onboarding Guide
-#### for team members
+#### For team members
 * [Home](https://github.com/tilburgsciencehub/onboard/wiki/Home)
 * [Our organization](https://github.com/tilburgsciencehub/onboard/wiki/Our-organization)
 * [Our core values](https://github.com/tilburgsciencehub/onboard/wiki/Introduction)
