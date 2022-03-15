@@ -28,12 +28,6 @@ WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3
 
 Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
 
-__IMPORTANT:__
-
-- If you are a __Research Assistant__, please always keep track of the time you spend working using [Clockify](https://clockify.me). Please do that whenever you work on projects related to our lab. Allocate your timing to one of the projects on Clockify, and add a brief note of what exactly you have worked on. No need to use tags for now. Also, let’s make all hours non-billable.
-- We have to invite you to join our workspace on Clockify - not having revceived an invite? Get in touch with a member of the core team, and also check [this FAQ](https://clockify.me/help/faq/received-invitation-cant-join-team).
-- More instructions here: https://youtu.be/R_SupqwTE58 (you can directly go to 9:23 for the timer option and 11:15 for the manual model).
-
 ## Tilburg Science Hub Core Team
 
 The Core Team, which coordinates the entire project (i.e., everything that Tilburg Science Hub is), has numerous additional meetings.
