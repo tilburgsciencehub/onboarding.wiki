@@ -18,26 +18,7 @@ __Our key tools are:__
 
 Finally, if Scrum is new to you, please [familiarize yourself with it here](https://tilburgsciencehub.com/learn/scrum). This is also a fantastic, Scrum-inspired book: ["Grip - Het Geheim van Slim Werken" (NL)](https://www.bol.com/nl/nl/f/grip/9200000095526264/).
 
-
-## Our meetings
-
-### Weekly WOW meetings:
-
-WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTdiZjY4MTctNDQ3Ny00NTQwLWFjNzItODY4OTUzOGIwYzQ0%40thread.v2/0?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22c4c328a3-5250-4a98-89c2-cd3fa4ffd536%22%7d) on Mondays from 16:30 pm to 16:45 pm. In these meetings we briefly check in, mention a WOW we experienced and share what we’re working on.
- 
-
-Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
-
-## Tilburg Science Hub Core Team
-
-The Core Team, which coordinates the entire project (i.e., everything that Tilburg Science Hub is), has numerous additional meetings.
-
-- During separately scheduled **strategic discussions**, the product owners (in collaboration with the team members) decide upon the needs for further development or improvement of Tilburg Science Hub. These needs form the product backlog and are broken down into smaller items/tasks that can be completed in a reasonable amount of time (for example a few hours). Items can be allocated to a specific team member.
-- During our team’s **sprint planning meeting**, which kicks off each new sprint, the product owners inspect the work from the backlog that’s most valuable to be done next and move these items to the sprint backlog. We also review tasks that have been completed in the previous sprint.
-- **During the sprint** (in our case a two-week period), team members complete the tasks selected by the product owners from the product backlog.
-- In addition to regular sprint meetings, the core team meets for a brief “**WOW meeting**” (max. 15 minutes) to discuss the past week’s successes: basically, anything we have achieved and are very proud of sharing with the team. This helps us stay connected and positive!
-
-## Communication
+## This is where we communicate
 
 ### The default is GitHub
 
@@ -52,3 +33,21 @@ Personal chats and meetings take place on teams.
 ### External communication
 
 Meeting somebody outside of Tilburg University? You can either use Teams or [Zoom](https://zoom.us) for setting up calls. When logging on to Zoom, please use the "SSO" login option, and use `tilburguniversity` as the domain ("`tilburguniversity.zoom.us`").
+
+## Our meetings
+
+### Weekly WOW meetings
+
+WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTdiZjY4MTctNDQ3Ny00NTQwLWFjNzItODY4OTUzOGIwYzQ0%40thread.v2/0?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22c4c328a3-5250-4a98-89c2-cd3fa4ffd536%22%7d) on Mondays from 16:30 pm to 16:45 pm. In these meetings we briefly check in, mention a WOW we experienced and share what we’re working on.
+ 
+
+Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
+
+### Tilburg Science Hub Core Team Meeting
+
+The Core Team, which coordinates the entire project (i.e., everything that Tilburg Science Hub is), has numerous additional meetings.
+
+- During separately scheduled **strategic discussions**, the product owners (in collaboration with the team members) decide upon the needs for further development or improvement of Tilburg Science Hub. These needs form the product backlog and are broken down into smaller items/tasks that can be completed in a reasonable amount of time (for example a few hours). Items can be allocated to a specific team member.
+- During our team’s **sprint planning meeting**, which kicks off each new sprint, the product owners inspect the work from the backlog that’s most valuable to be done next and move these items to the sprint backlog. We also review tasks that have been completed in the previous sprint.
+- **During the sprint** (in our case a two-week period), team members complete the tasks selected by the product owners from the product backlog.
+- In addition to regular sprint meetings, the core team meets for a brief “**WOW meeting**” (max. 15 minutes) to discuss the past week’s successes: basically, anything we have achieved and are very proud of sharing with the team. This helps us stay connected and positive!
