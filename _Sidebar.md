@@ -7,6 +7,7 @@
   * [Our way of working](https://github.com/tilburgsciencehub/onboard/wiki/Our-way-of-working)
   * [Setting up your computer](https://github.com/tilburgsciencehub/onboarding/wiki/Setting-up-your-computer)
   * [Working at Tilburg University](https://github.com/tilburgsciencehub/onboard/wiki/Working-at-Tilburg-University)
+  * [Tracking your working hours](https://github.com/tilburgsciencehub/onboarding/wiki/Tracking-your-working-hours)
   * [Meet your colleagues!](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
 * Working on Empirical Projects
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
