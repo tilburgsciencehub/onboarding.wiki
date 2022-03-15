@@ -45,8 +45,16 @@ The Core Team, which coordinates the entire project (i.e., everything that Tilbu
 
 ## Communication
 
-### Use Zoom for video calls
-Using your Tilburg University login, you can [make use of Zoom](https://zoom.us) for setting up calls with colleagues or external parties. Please use the "SSO" login option, and use `tilburguniversity` as the domain ("`tilburguniversity.zoom.us`").
+### The default is GitHub
 
-### Use Microsoft Teams for informal chats
-Tilburg University also uses Microsoft Teams. At Tilburg Science Hub, we mainly use Teams as a way to chat with one another. Please log on to Teams and send a message to your advisor(s); we'll then be able to add you to the right channels.
+Communication about project-related work takes place on our GitHub repositories (most likely https://github.com/tilburgsciencehub/website; unless you are working in any project-specific repository, see https://github.com/tilburgsciencehub.com/repositories).
+
+### Personal communication within the Tilburg Science Hub team
+
+Personal chats and meetings take place on teams.
+
+- [Join our Teams Page](https://teams.microsoft.com/l/team/19%3ac68dde89365b42128a6f37235bede28b%40thread.tacv2/conversations?groupId=48e99608-2783-4a29-843f-57316b7ab9b6&tenantId=7a5561df-6599-4898-8a20-cce41db3b44f)
+
+### External communication
+
+Meeting somebody outside of Tilburg University? You can either use Teams or [Zoom](https://zoom.us) for setting up calls. When logging on to Zoom, please use the "SSO" login option, and use `tilburguniversity` as the domain ("`tilburguniversity.zoom.us`").
