@@ -30,3 +30,4 @@
 * [Papers](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
 * [Google Analytics](https://datastudio.google.com/s/rLMLOM_NREM)
 * [Technical Maintenance](https://github.com/tilburgsciencehub/maintainer-handbook/wiki)
+* [Checklist to Onboard New Members](https://github.com/tilburgsciencehub/onboarding/wiki/Checklist-to-onboard-new-team-members)
