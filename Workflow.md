@@ -11,6 +11,3 @@ Wonder how to collaborate on projects using GitHub? [Check it out here!](https:/
 
 3. We keep all of our communication on GitHub (use Issues); only if needed, you can take the communication to other channels (e.g., Teams or email, such as when arranging appointments, etc.).
 
-## Appendices:
-- [Mothball repositories](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/mothball/)
-
