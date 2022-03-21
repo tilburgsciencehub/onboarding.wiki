@@ -1,4 +1,4 @@
-When working on projects, we follow a few simple rules.
+When working on (empirical) projects, we follow a few simple rules.
 
 1. All of our code is __publicly available on GitHub.__ 
    - If there is no repository yet for the project you are working on, create one in the Tilburg Science Hub organization.
