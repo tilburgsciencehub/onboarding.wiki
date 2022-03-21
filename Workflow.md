@@ -1,4 +1,4 @@
-When working on (empirical) projects, we always work in GitHub repositories.
+When working on (empirical) projects, we always work in GitHub repositories. See also [here](https://github.com/tilburgsciencehub/onboarding/wiki/Our-way-of-working).
 
 1. All of our code is __publicly available on GitHub.__ 
    - If there is no repository yet for the project you are working on, create one in the Tilburg Science Hub organization.
