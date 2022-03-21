@@ -9,3 +9,4 @@ When working on (empirical) projects, we always work in GitHub repositories.
 
 3. We keep all of our communication on GitHub (use Issues); only if needed, you can take the communication to other channels (e.g., Teams or email, such as when arranging appointments, etc.).
 
+__Wonder how to collaborate on projects using GitHub?__ [Check it out here!](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/github-workflow/).
