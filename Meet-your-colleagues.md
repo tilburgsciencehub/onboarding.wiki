@@ -12,14 +12,12 @@ __Core members:__
 |---|---|---|
 |Hannes Datta   |h.datta@tilburguniversity.edu   |[@hannesdatta](https://github.com/hannesdatta)   |
 |Tobias Klein  |t.j.klein@tilburguniversity.edu   |[@kleintob](https://github.com/kleintob)  |
-|Andrea Antonacci   | a.d.antonacci@tilburguniversity.edu  | [@andreantonacci](https://github.com/andreantonacci)  |
 |Pam Dupont   | p.h.dupont@tilburguniversity.edu  | ---  |
 
 __RA pool:__
 |Name   |E-mail   |GitHub handle   |
 |---|---|---|
 |Bilge Kasapoglu |b.kasapoglu@tilburguniversity.edu  |[@BilgeKasapoglu](https://github.com/BilgeKasapoglu)   |
-|Tomeu López-Nieto Veitch   |t.lopez-nietoveitch@tilburguniversity.edu  |[@Tomeulnv](https://github.com/Tomeulnv)   |
 |Gastón Mullin  |g.mullin@tilburguniversity.edu  |---   |
 
 
@@ -29,3 +27,6 @@ __Friends & coauthors:__
 |Bart J. Bronnenberg   |bart.bronnenberg@tilburguniversity.edu   |[@bbronnen](https://github.com/bbronnen)   |
 |Max J. Pachali  |m.j.pachali@tilburguniversity.edu   |[@mpachali](https://github.com/mpachali)|
 
+__Alumni:__
+|Andrea Antonacci   | a.d.antonacci@tilburguniversity.edu  | [@andreantonacci](https://github.com/andreantonacci)  |
+|Tomeu López-Nieto Veitch   |t.lopez-nietoveitch@tilburguniversity.edu  |[@Tomeulnv](https://github.com/Tomeulnv)   |
