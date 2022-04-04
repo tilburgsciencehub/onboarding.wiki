@@ -33,3 +33,6 @@ __Alumni:__
 |Name   |E-mail   |GitHub handle   | 
 |Andrea Antonacci   | a.d.antonacci@tilburguniversity.edu  | [@andreantonacci](https://github.com/andreantonacci)  |
 |Tomeu López-Nieto Veitch   |t.lopez-nietoveitch@tilburguniversity.edu  |[@Tomeulnv](https://github.com/Tomeulnv)   |
+
+
+see also here for [alumni reviews](https://github.com/tilburgsciencehub/onboard/wiki/Alumni)
