@@ -15,6 +15,11 @@
 - Think about how to improve it - e.g., rewriting, adding a line of code, etc. ("small improvement")
 - Contribute using forking/cloning, running the site w/ Hugo, and issuing a Pull Request
 
+
+## Hang out w/ somebody from our team
+- Send an invite to a member of our RA pool and meet him/her on campus.
+- Talk about what they've been working on so far, and ask for feedback on what you're planning to work on.
+
 ## Meeting our researchers
 - Find a researcher at the school/department you're studying at. Meet the researcher for a quick interview about his/her research project. Try to learn what tools they use, what they perceive as bottlenecks in their research, and how Tilburg Science Hub can help them to improve their projects.
 - Propose a building block or tutorial by means of a new issue
