@@ -7,3 +7,15 @@
 # Communication
 - [ ] Announced joining on Teams?
 
+# Onboarding tasks
+
+## Getting to know our site 101
+- Familiarize yourself w/ our site (https://tilburgsciencehub.com)
+- Learn something cool (e.g., find a tutorial or building block and try to implement it in your own work)
+- Think about how to improve it - e.g., rewriting, adding a line of code, etc. ("small improvement")
+- Contribute using forking/cloning, running the site w/ Hugo, and issuing a Pull Request
+
+## Meeting our researchers
+- Find a researcher at the school/department you're studying at. Meet the researcher for a quick interview about his/her research project. Try to learn what tools they use, what they perceive as bottlenecks in their research, and how Tilburg Science Hub can help them to improve their projects.
+- Propose a building block or tutorial by means of a new issue
+
