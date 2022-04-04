@@ -30,5 +30,6 @@ __Friends & coauthors:__
 |Max J. Pachali  |m.j.pachali@tilburguniversity.edu   |[@mpachali](https://github.com/mpachali)|
 
 __Alumni:__
+|Name   |E-mail   |GitHub handle   | 
 |Andrea Antonacci   | a.d.antonacci@tilburguniversity.edu  | [@andreantonacci](https://github.com/andreantonacci)  |
 |Tomeu López-Nieto Veitch   |t.lopez-nietoveitch@tilburguniversity.edu  |[@Tomeulnv](https://github.com/Tomeulnv)   |
