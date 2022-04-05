@@ -12,17 +12,25 @@
 
 # Onboarding tasks
 
-## 1) Getting to know our site 101
+## 1) Familiarize yourself w/ the site and our project
+- Go through this onboarding guide
+- Browse through https://tilburgsciencehub.com - check out building blocks, tutorials, examples
+- Check how we write issues/do our R&D at https://github.com/tilburgsciencehub/website/issues
+- Check how we organize issues on a project board using a Scrum board: https://github.com/tilburgsciencehub/website/issues
+- Don't forget to track your time working for us - even when you're reading/learning! (see onboarding guide --> clockify)
+- Go check out our projects' repositories at https://github.com/orgs/tilburgsciencehub/repositories
+
+## 2) Contribute something small to our site
 - Familiarize yourself w/ our site (https://tilburgsciencehub.com)
 - Learn something cool (e.g., find a tutorial or building block and try to implement it in your own work)
 - Think about how to improve it - e.g., rewriting, adding a line of code, etc. ("small improvement")
 - Contribute using forking/cloning, running the site w/ Hugo, and issuing a Pull Request
 
-## 2) Hang out w/ somebody from our team
+## 3) Hang out w/ somebody from our team
 - Send an invite to a member of our RA pool and meet him/her on campus.
 - Talk about what they've been working on so far, and ask for feedback on what you're planning to work on.
 
-## 3) Meeting our researchers & write an issue
+## 4) Meeting our researchers & write an issue
 - Find a researcher at the school/department you're studying at. Meet the researcher for a quick interview about his/her research project. Try to learn what tools they use, what they perceive as bottlenecks in their research, and how Tilburg Science Hub can help them to improve their projects.
 - Propose a building block or tutorial by means of a new issue
 
