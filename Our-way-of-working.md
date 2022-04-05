@@ -12,6 +12,7 @@ __Our key tools are:__
 - GitHub Repositories (for each project, like our core platform, but also for each research project)
     - ➡️ [check out the repository for our core platform here](https://github.com/tilburgsciencehub/website) 
 - GitHub Issues, that clearly define manageable tasks and assign team members to it.
+    - ➡️ [familiarize yourself with GitHub](https://lab.github.com/githubtraining/introduction-to-github) 
     - ➡️ [learn now how to write good issues, and work on them to get the job done](https://tilburgsciencehub.com/write/issues) 
 - Kanban-style project boards to prioritize Issues
     - ➡️ [check out the project board of Tilburg Science Hub here](https://github.com/orgs/tilburgsciencehub/projects/3/)
