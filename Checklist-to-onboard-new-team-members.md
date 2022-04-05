@@ -26,7 +26,7 @@
 - Familiarize yourself w/ our site (https://tilburgsciencehub.com)
 - Learn something cool (e.g., find a tutorial or building block and try to implement it in your own work)
 - Think about how to improve it - e.g., rewriting, adding a line of code, etc. ("small improvement")
-- Contribute using forking/cloning, running the site w/ Hugo, and issuing a Pull Request
+- Contribute using forking/cloning, running the site w/ Hugo, and issuing a Pull Request -- just click on the big yellow "CONTRIBUTE" button (https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/contribute/)
 
 ## 3) Hang out w/ somebody from our team
 - Send an invite to a member of our RA pool and meet him/her on campus.
