@@ -20,7 +20,8 @@ __RA pool:__
 |Bilge Kasapoglu |b.kasapoglu@tilburguniversity.edu  |[@BilgeKasapoglu](https://github.com/BilgeKasapoglu)   |
 |Gastón Mullin  |g.mullin@tilburguniversity.edu  |---   |
 |Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
-|Ralph Delsing |r.r.delsing@tilburguniversity.edu | [@RalphGit21](https://github.com/RalphGit21)
+|Ralph Delsing |r.r.delsing@tilburguniversity.edu | [@RalphGit21](https://github.com/RalphGit21)   |
+|Cas Ruger |c.a.s.ruger@tilburguniversity.edu  |[@casruger](https://github.com/casruger)   |
 
 
 __Friends & coauthors:__
