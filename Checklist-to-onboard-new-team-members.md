@@ -35,5 +35,5 @@
 
 ## 4) Meeting our researchers & write an issue
 - Find a researcher at the school/department you're studying at. Meet the researcher for a quick interview about his/her research project. Try to learn what tools they use, what they perceive as bottlenecks in their research, and how Tilburg Science Hub can help them to improve their projects.
-- Propose a building block or tutorial by means of a [new issue](https://github.com/tilburgsciencehub/website/issues/new)
+- Propose a building block or tutorial by means of a [new issue](https://github.com/tilburgsciencehub/website/issues/new/choose)
 
