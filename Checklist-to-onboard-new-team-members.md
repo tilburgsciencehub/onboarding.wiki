@@ -31,8 +31,9 @@
 ## 3) Hang out w/ somebody from our team
 - Send an invite to a member of our RA pool and meet him/her on campus.
 - Talk about what they've been working on so far, and ask for feedback on what you're planning to work on.
+- Can you identify two ways in which you can help the team member, and two ways in which the team member could help you?
 
 ## 4) Meeting our researchers & write an issue
 - Find a researcher at the school/department you're studying at. Meet the researcher for a quick interview about his/her research project. Try to learn what tools they use, what they perceive as bottlenecks in their research, and how Tilburg Science Hub can help them to improve their projects.
-- Propose a building block or tutorial by means of a new issue
+- Propose a building block or tutorial by means of a [new issue](https://github.com/tilburgsciencehub/website/issues/new)
 
