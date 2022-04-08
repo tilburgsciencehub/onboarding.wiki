@@ -1,6 +1,6 @@
 # Your work = your flexibility
 
-At Tilburg Science Hub, your working hours are between 9am and 5pm. __In practice, you can choose yourself *when* to work.__ Let's say you have something else to do during the day, it's perfectly fine working in the evenings or on weekends. It's just that we don't pay anything extra if you (voluntarily) choose to allocate your work differently.
+At Tilburg Science Hub, your working hours are Monday - Friday before 8pm. __In practice, you can choose yourself *when* to work.__ Let's say you have something else to do during the day, it's perfectly fine working in the evenings or on weekends. It's just that we don't pay anything extra if you (voluntarily) choose to allocate your work differently.
 
 ## This is how you get paid
 
