@@ -51,6 +51,12 @@ You can read more on [how to work with large files on GitHub here](https://tilbu
 
 [Install Git LFS](https://git-lfs.github.com/). Note that you only need to do step 1 under "Getting Started" at this point.
 
+### Hugo
+To run our site local and see the live changes you make you need Hugo. You can read how to install Hugo on [this site](https://gohugo.io/getting-started/installing/).
+
+To see how to run the site local see our [contribute page](https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/pullrequests/#if-you-want-to-write-new-content).
+
+
 ## Data
 
 We use a combination of different services for storing data. Check with your colleagues on which data storage service they expect you to use.
