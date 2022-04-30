@@ -28,7 +28,7 @@
 * [Blade and Research Clusters](https://github.com/tilburgsciencehub/onboard/wiki/Research-Clusters)
 * [Preparing for the weekly RA meetings](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings)
 * [Papers](https://github.com/tilburgsciencehub/onboard/wiki/Papers)
-* [Google Analytics](https://datastudio.google.com/s/rLMLOM_NREM)
+* [Website visitors data](https://github.com/tilburgsciencehub/onboarding/wiki/Website-visitors-data)
 * [Technical Maintenance](https://github.com/tilburgsciencehub/maintainer-handbook/wiki)
 * [Checklist to Onboard New Members](https://github.com/tilburgsciencehub/onboarding/wiki/Checklist-to-onboard-new-team-members)
 * [Archiving repositories](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/mothball/)
