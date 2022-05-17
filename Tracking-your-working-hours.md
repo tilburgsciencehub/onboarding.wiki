@@ -14,6 +14,8 @@ At Tilburg Science Hub, your working hours are Monday - Friday before 8pm. __In 
 3. Have the form signed by your supervisor (typically Hannes or Tobias). 
 4. Send the form to [HR services](mailto:hrservices@tilburguniversity.edu) before the 5th of each month (i.e., getting paid for February requires you to hand in your form by 5 March at the latest).
 
+Note that you receive your salary around the 24th of the month following the month you have declared your working hours (e.g., if you have reported your working hours for July and submitted those by 4 August, you will be paid for these hours around 24 August).
+
 ## Join Clockify now!
 - We have to invite you to join our workspace on Clockify - not having received an invite? Get in touch with a member of the core team.
 - More questions? Check [this FAQ](https://clockify.me/help/faq/received-invitation-cant-join-team) or this YouTube video ([timer option feature](https://youtu.be/R_SupqwTE58?t=563), [manual model](https://youtu.be/R_SupqwTE58?t=675)).
