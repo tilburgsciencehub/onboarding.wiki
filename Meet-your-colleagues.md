@@ -12,29 +12,22 @@ __Core members:__
 |---|---|---|
 |Hannes Datta   |h.datta@tilburguniversity.edu   |[@hannesdatta](https://github.com/hannesdatta)   |
 |Tobias Klein  |t.j.klein@tilburguniversity.edu   |[@kleintob](https://github.com/kleintob)  |
-|Pam Dupont   | p.h.dupont@tilburguniversity.edu  | ---  |
 
 __RA pool:__
 |Name   |E-mail   |GitHub handle   |
 |---|---|---|
-|Bilge Kasapoglu |b.kasapoglu@tilburguniversity.edu  |[@BilgeKasapoglu](https://github.com/BilgeKasapoglu)   |
 |Gastón Mullin  |g.mullin@tilburguniversity.edu  |---   |
 |Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
-|Ralph Delsing |r.r.delsing@tilburguniversity.edu | [@RalphGit21](https://github.com/RalphGit21)   |
 |Cas Ruger |c.a.s.ruger@tilburguniversity.edu  |[@casruger](https://github.com/casruger)   |
-
-
-__Friends & coauthors:__
-|Name   |E-mail   |GitHub handle   | 
-|---|---|---|
-|Bart J. Bronnenberg   |bart.bronnenberg@tilburguniversity.edu   |[@bbronnen](https://github.com/bbronnen)   |
-|Max J. Pachali  |m.j.pachali@tilburguniversity.edu   |[@mpachali](https://github.com/mpachali)|
 
 __Alumni:__
 |Name   |E-mail   |GitHub handle   | 
 |---|---|---|
 |Andrea Antonacci   | a.d.antonacci@tilburguniversity.edu  | [@andreantonacci](https://github.com/andreantonacci)  |
 |Tomeu López-Nieto Veitch   |t.lopez-nietoveitch@tilburguniversity.edu  |[@Tomeulnv](https://github.com/Tomeulnv)   |
+|Ralph Delsing |r.r.delsing@tilburguniversity.edu | [@RalphGit21](https://github.com/RalphGit21)   |
+|Bilge Kasapoglu |b.kasapoglu@tilburguniversity.edu  |[@BilgeKasapoglu](https://github.com/BilgeKasapoglu)   |
+|Pam Dupont   | p.h.dupont@tilburguniversity.edu  | ---  |
 
 
 see also here for [alumni reviews](https://github.com/tilburgsciencehub/onboard/wiki/Alumni)
