@@ -1,4 +1,4 @@
-# Tilburg Science Hub visitors are tracked using Google Analytics and Tag manager. 
+## Tilburg Science Hub visitors are tracked using Google Analytics and Tag manager. 
 For a dashboard of the visitors stats see the [Google Data Studio dashboard](https://datastudio.google.com/s/rLMLOM_NREM).
 
 For more details ask permission to [Google Analytics](https://analytics.google.com/).
