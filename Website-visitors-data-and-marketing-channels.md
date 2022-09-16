@@ -23,3 +23,5 @@ Google ads: https://ads.google.com/
 
 Facebook/Instagram ads: https://business.facebook.com/
 
+### Access
+If you want access to one of the marketing channels, ask permission from Hannes Datta. All our channels are set up for two-step verification, thus adding your own login details with the right permissions is necessary. 
