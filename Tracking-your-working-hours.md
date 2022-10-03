@@ -10,7 +10,7 @@ At Tilburg Science Hub, your working hours are Monday - Friday before 8pm. __In 
 ## This is how you get paid
 
 1. Please (continuously) track the time that you spent working using [Clockify](https://clickify.me). There is also a [Clockify app](https://clockify.me/apps) you can use that facilitates tracking on-the-fly!
-2. To be paid for the hours you worked, please complete (monthly!) the [form](https://www.tilburguniversity.edu/sites/default/files/download/2020-4-6%20Declaratie%20uren%20oproepkracht%20ENGELS%20-%20v%202.pdf), based on your Clockify records. Hours worked outside the regular working hours need to be filled in the __first__ column (i.e., Monday - Friday, before 8pm). 
+2. To be paid for the hours you worked, please complete (monthly!) the [form](https://www.tilburguniversity.edu/system/files/download/Hours%20under%20stand%20by%20contract%20uk.pdf), based on your Clockify records. Hours worked outside the regular working hours need to be filled in the __first__ column (i.e., Monday - Friday, before 8pm). 
 3. Have the form signed by your supervisor (typically Hannes or Tobias). 
 4. Send the form to [HR services](mailto:hrservices@tilburguniversity.edu) before the 5th of each month (i.e., getting paid for February requires you to hand in your form by 5 March at the latest).
 
