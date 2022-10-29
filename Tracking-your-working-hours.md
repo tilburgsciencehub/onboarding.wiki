@@ -10,9 +10,9 @@ At Tilburg Science Hub, your working hours are Monday - Friday before 8pm. __In 
 ## This is how you get paid
 
 1. Please (continuously) track the time that you spent working using [Clockify](https://clickify.me). There is also a [Clockify app](https://clockify.me/apps) you can use that facilitates tracking on-the-fly!
-2. To be paid for the hours you worked, please complete (monthly!) the [form](https://www.tilburguniversity.edu/system/files/download/Hours%20under%20stand%20by%20contract%20uk.pdf), based on your Clockify records. Hours worked outside the regular working hours need to be filled in the __first__ column (i.e., Monday - Friday, before 8pm). 
-3. Have the form signed by your supervisor (typically Hannes or Tobias). 
-4. Send the form to [HR services](mailto:hrservices@tilburguniversity.edu) before the 5th of each month (i.e., getting paid for February requires you to hand in your form by 5 March at the latest).
+2. On the 1st of each month, one assigned person will run the [script](https://github.com/tilburgsciencehub/clockify-pdf-automation), which will automatically fill in the [form](https://www.tilburguniversity.edu/system/files/download/Hours%20under%20stand%20by%20contract%20uk.pdf) based on the Clockify records (for each TSH team member). Hours worked outside the regular working hours will be filled in the __first__ column (i.e., Monday - Friday, before 8pm). 
+3. The generated forms will be signed by your supervisor (typically Hannes or Tobias) and sent to you by the person in charge of running the script.
+4. Send the signed form to [HR services](mailto:hrservices@tilburguniversity.edu) before the 5th of each month (i.e., getting paid for February requires you to hand in your form by 5 March at the latest).
 
 Note that you receive your salary around the 24th of the month following the month you have declared your working hours (e.g., if you have reported your working hours for July and submitted those by 4 August, you will be paid for these hours around 24 August).
 
