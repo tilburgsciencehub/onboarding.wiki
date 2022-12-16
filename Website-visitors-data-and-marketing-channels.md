@@ -12,6 +12,8 @@ LinkedIn: https://www.linkedin.com/company/tilburgsciencehub
 
 Twitter: https://twitter.com/tilburgscience
 
+We aim to post something every other week. Each post should be in our style which can be found in the Google Drive folder. 
+
 Instagram: https://www.instagram.com/tilburgsciencehub (only used for advertisements)
 
 Facebook: https://www.facebook.com/tilburgsciencehub (only used for advertisements)
