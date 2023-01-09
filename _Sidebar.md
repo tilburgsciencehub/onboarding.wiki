@@ -32,3 +32,4 @@
 * [Technical Maintenance](https://github.com/tilburgsciencehub/maintainer-handbook/wiki)
 * [Checklist to Onboard New Members](https://github.com/tilburgsciencehub/onboarding/wiki/Checklist-to-onboard-new-team-members)
 * [Archiving repositories](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/mothball/)
+* [Reimburse your expenses](https://github.com/tilburgsciencehub/onboarding/wiki/How-to-get-reimbursed-for-TSH-related-expenses)
