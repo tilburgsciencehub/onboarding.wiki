@@ -45,6 +45,13 @@ WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3
 Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
 --->
 
+### RA pool Check-in Office Hours
+
+Research Assistants employed via the Tilburg Science Hub's pool system should regularly schedule office hours to meet with a member of the Core team to "check-in" and discuss their work. 
+
+Current Format: 15 mins, sign up to chat every 2-3 weeks
+Sign Up Link: [Calendly](https://calendly.com/lachlan-deer/tsh-office-hours)
+
 ### Tilburg Science Hub Core Team Meeting
 
 The Core Team, which coordinates the entire project (i.e., everything that Tilburg Science Hub is), has numerous additional meetings.
