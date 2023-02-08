@@ -10,6 +10,7 @@
   * [Tracking your working hours](https://github.com/tilburgsciencehub/onboarding/wiki/Tracking-your-working-hours)
   * [Meet your colleagues!](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
 * Working on Projects
+  * [Current Projects](https://github.com/tilburgsciencehub/onboarding/wiki/Current-Development-Projects)
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
   * [Data access and storage](https://github.com/tilburgsciencehub/onboard/wiki/Data)
