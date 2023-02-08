@@ -12,13 +12,20 @@ __Core members:__
 |---|---|---|
 |Hannes Datta   |h.datta@tilburguniversity.edu   |[@hannesdatta](https://github.com/hannesdatta)   |
 |Tobias Klein  |t.j.klein@tilburguniversity.edu   |[@kleintob](https://github.com/kleintob)  |
+|Lachlan Deer  |l.k.deer@tilburguniversity.edu   |[@lachlandeer](https://github.com/lachlandeer)  |
+|Shrabastee Banerjee  |shrabastee.b@tilburguniversity.edu   |[@shrabasteebanerjee](https://github.com/shrabasteebanerjee)  |
 
 __RA pool:__
 |Name   |E-mail   |GitHub handle   |
 |---|---|---|
-|Gastón Mullin  |g.mullin@tilburguniversity.edu  |---   |
 |Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
-|Cas Ruger |c.a.s.ruger@tilburguniversity.edu  |[@casruger](https://github.com/casruger)   |
+|Paulina Ambroziak |p.k.ambroziak@tilburguniversity.edu  |[@MKT-Analytics](https://github.com/MKT-Analytics)   |
+|Theirry Lahaije |t.p.lahaije@tilburguniversity.edu  |[@thierrylahaije](https://github.com/thierrylahaije)   |
+|Gastón Mullin |g.mullin@tilburguniversity.edu |[@gmullin-tiu](https://github.com/gmullin-tiu)   |
+|Diego Sánchez Pérez |d.sanchezperez@tilburguniversity.edu |[@DiSanchz](https://github.com/DiSanchz)   |
+
+
+
 
 __Alumni:__
 |Name   |E-mail   |GitHub handle   | 
@@ -28,6 +35,9 @@ __Alumni:__
 |Ralph Delsing |r.r.delsing@tilburguniversity.edu | [@RalphGit21](https://github.com/RalphGit21)   |
 |Bilge Kasapoglu |b.kasapoglu@tilburguniversity.edu  |[@BilgeKasapoglu](https://github.com/BilgeKasapoglu)   |
 |Pam Dupont   | p.h.dupont@tilburguniversity.edu  | ---  |
+|Julie Habets |j.n.g.habets@tilburguniversity.edu |[@juliehabets](https://github.com/juliehabets)   |
+|Cas Ruger |c.a.s.ruger@tilburguniversity.edu  |[@casruger](https://github.com/casruger)   |
+
 
 
 see also here for [alumni reviews](https://github.com/tilburgsciencehub/onboard/wiki/Alumni)
