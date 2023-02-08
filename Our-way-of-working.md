@@ -39,10 +39,11 @@ Meeting somebody outside of Tilburg University? You can either use Teams or [Zoo
 
 ### Weekly WOW meetings
 
-WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTdiZjY4MTctNDQ3Ny00NTQwLWFjNzItODY4OTUzOGIwYzQ0%40thread.v2/0?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22c4c328a3-5250-4a98-89c2-cd3fa4ffd536%22%7d) on Mondays from 16:30 pm to 16:45 pm. In these meetings we briefly check in, mention a WOW we experienced and share what we’re working on.
+WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTdiZjY4MTctNDQ3Ny00NTQwLWFjNzItODY4OTUzOGIwYzQ0%40thread.v2/0?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22c4c328a3-5250-4a98-89c2-cd3fa4ffd536%22%7d) on Mondays from 16:40 pm to 17:00 pm. In these meetings we briefly check in, mention a WOW we experienced and share what we’re working on.
  
-
+<!---
 Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
+--->
 
 ### Tilburg Science Hub Core Team Meeting
 
