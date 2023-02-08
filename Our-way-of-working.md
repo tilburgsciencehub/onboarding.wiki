@@ -49,8 +49,9 @@ Before the meeting, please send us an email with ➡️ [your meeting preparatio
 
 Research Assistants employed via the Tilburg Science Hub's pool system should regularly schedule office hours to meet with a member of the Core team to "check-in" and discuss their work. 
 
-Current Format: 15 mins, sign up to chat every 2-3 weeks
-Sign Up Link: [Calendly](https://calendly.com/lachlan-deer/tsh-office-hours)
+**Current Format: 15 mins, sign up to chat every 2-3 weeks**
+
+*Sign Up Link*: [Calendly](https://calendly.com/lachlan-deer/tsh-office-hours)
 
 ### Tilburg Science Hub Core Team Meeting
 
