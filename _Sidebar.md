@@ -11,7 +11,7 @@
   * [Meet your colleagues!](https://github.com/tilburgsciencehub/onboard/wiki/Meet-your-colleagues)
 * Working on Projects
   * [Current Projects](https://github.com/tilburgsciencehub/onboarding/wiki/Current-Development-Projects)
-  * [What to Work On?](https://github.com/tilburgsciencehub/onboarding/wiki/Developing-New-Content)
+  * [What to Work On?](https://github.com/tilburgsciencehub/onboarding/wiki/What-to-work-on)
   * [GitHub Workflow](https://github.com/tilburgsciencehub/onboard/wiki/Workflow)
   * [Coding guidelines](https://github.com/tilburgsciencehub/onboard/wiki/Code)
   * [Data access and storage](https://github.com/tilburgsciencehub/onboard/wiki/Data)
