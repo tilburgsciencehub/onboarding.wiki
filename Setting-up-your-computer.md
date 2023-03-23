@@ -27,6 +27,13 @@ Anyone who is new to Git / GitHub should start by reading the following GitHub g
 - [Get Started with Using Git and GitHub](https://tilburgsciencehub.com/learn/versioning)
 - [The Most Important Git Commands You Should Know](https://tilburgsciencehub.com/use/git-bash)
 
+DataCamp Courses:
+* [Introduction to Git](https://www.datacamp.com/courses/introduction-to-git)
+* [Git for Data Scientists](https://www.datacamp.com/courses/introduction-to-git-for-data-science)
+* [GitHub Concepts](https://www.datacamp.com/courses/github-concepts)
+
+For premium DataCamp subscription go to: _[Premium DataCamp access](https://www.datacamp.com/groups/shared_links/a88c8a218963bb637aa5e933ac615626815c76481a4ebb30dfca206ea9de5397)_
+
 Other valuable guides are:
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
 * [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
