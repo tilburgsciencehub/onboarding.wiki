@@ -1,6 +1,7 @@
 # Starting your work
 - How to get paid ([https://clockify.me]())
 - How to find out what to work on
+- Have been able to get in touch with your buddy?
 
 # Access to our apps and platforms
 - [ ] Access to [Clockify](https://clockify.me)
