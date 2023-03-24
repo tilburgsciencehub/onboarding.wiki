@@ -1,14 +1,17 @@
-# Access
+# Starting your work
+- How to get paid ([https://clockify.me]())
+- How to find out what to work on
 
-- [ ] Access to [Clockify](https://clockify.me) and how to get paid
+# Access to our apps and platforms
+- [ ] Access to [Clockify](https://clockify.me)
 - [ ] Asked to [create a GitHub account](https://github.com/join)
 - [ ] Added to [GitHub organization](https://github.com/tilburgsciencehub) (most likely RA pool)? 
 - [ ] Added to [Teams page](https://teams.microsoft.com/l/team/19%3ac68dde89365b42128a6f37235bede28b%40thread.tacv2/conversations?groupId=48e99608-2783-4a29-843f-57316b7ab9b6&tenantId=7a5561df-6599-4898-8a20-cce41db3b44f)?
-- [ ] Added to Google Drive folder?
-- [ ] If necessary, added to Google Analytics/Search Console, Algolia, Netlify?
-- [ ] If necessary, view the [technical appendix](https://github.com/tilburgsciencehub/maintainer-handbook/wiki)
 - [ ] Invited to weekly WOWs (Outlook invite)?
 - [ ] Pre-schedule meeting time for sprint planning
+- [ ] If necessary, added to Google Drive folder?
+- [ ] If necessary, added to Google Analytics/Search Console, Algolia, Netlify?
+- [ ] If necessary, view the [technical appendix](https://github.com/tilburgsciencehub/maintainer-handbook/wiki)
 
 # Communication
 - [ ] Announced joining on Teams?
