@@ -1,7 +1,7 @@
 # Starting your work
 - How to get paid ([https://clockify.me]())
-- How to find out what to work on
-- Have been able to get in touch with your buddy?
+- How to find out [what to work on](https://github.com/tilburgsciencehub/onboarding/wiki/Current-Development-Projects)
+- Have you been able to get in touch with your buddy?
 
 # Access to our apps and platforms
 - [ ] Access to [Clockify](https://clockify.me)
