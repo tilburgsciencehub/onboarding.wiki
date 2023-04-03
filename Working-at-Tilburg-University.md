@@ -22,6 +22,4 @@ If you require access to more powerful computing services, read our [guide to th
 
 # On campus
 
-Curious to see/preview who's in the office and who works from home? Staff associated with Tilburg University's Marketing Department can use this tool: [HyThere](https://tiu.nu/whoisin-marketing).
-
-Want to create a similar attendance tool for other schools? [Simply create your own team and share the link with team members!](https://hythere.io).
+Curious to see/preview who's in the office and who works from home? Ask your colleagues via Teams!
