@@ -86,7 +86,7 @@ On your personal machine, run the command `brew install rclone` or download from
 
 ### Amazon Web Services / AWS S3
 
-Another service frequently used is AWS S3, which can be considered a commercial version of Research Drive. To access files, you need the so-called AWS command line interface (called `awscli`). Follow [these steps to install it on your computer](https://tilburgsciencehub.com/get/awscli.
+Another service frequently used is AWS S3, which can be considered a commercial version of Research Drive. To access files, you need the so-called AWS command line interface (called `awscli`). Follow [these steps to install it on your computer](https://tilburgsciencehub.com/get/awscli).
 
 Does your project involve AWS S3? Then please approach a team member (typically your team leader) to obtain the necessary login credentials.
 
