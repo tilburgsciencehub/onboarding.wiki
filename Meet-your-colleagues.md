@@ -20,9 +20,16 @@ __RA pool:__
 |---|---|---|
 |Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
 |Paulina Ambroziak |p.k.ambroziak@tilburguniversity.edu  |[@MKT-Analytics](https://github.com/MKT-Analytics)   |
-|Theirry Lahaije |t.p.lahaije@tilburguniversity.edu  |[@thierrylahaije](https://github.com/thierrylahaije)   |
+|Thierry Lahaije |t.p.lahaije@tilburguniversity.edu  |[@thierrylahaije](https://github.com/thierrylahaije)   |
 |Gastón Mullin |g.mullin@tilburguniversity.edu |[@gmullin-tiu](https://github.com/gmullin-tiu)   |
 |Diego Sánchez Pérez |d.sanchezperez@tilburguniversity.edu |[@DiSanchz](https://github.com/DiSanchz)   |
+|Ana Bianca Luca |a.b.luca@tilburguniversity.edu |[@ana-bianca-luca](https://github.com/ana-bianca-luca)   |
+|Fernando Iscar |f.iscar@tilburguniversity.edu |[@Fernando-Iscar](https://github.com/Fernando-Iscar)   |
+|Valerie Vossen |v.a.p.m.vossen@tilburguniversity.edu |[@valerievossen](https://github.com/valerievossen)   |
+|Niels Rahder |n.j.rahder@tilburguniversity.edu |[@NielsRahder](https://github.com/NielsRahder)   |
+|Fleur Le Mire |f.m.d.lemire@tilburguniversity.edu |[@fleurlemire](https://github.com/fleurlemire)   |
+|Aakriti Gupta |a.gupta_4@tilburguniversity.edu |[@Aakriti-G](https://github.com/Aakriti-G)   |
+
 
 
 
