@@ -63,6 +63,12 @@ If you want to make changes to the website and see how these would look, you nee
 
 To see how to run the site local see our [contribute page](https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/pullrequests/#if-you-want-to-write-new-content).
 
+Some resources for learning more about building a website with Hugo are [our tutorial on Hugo](https://tilburgsciencehub.com/tutorials/code-like-a-pro/hugo-website/hugo-website-overview/) or [this article](https://kinsta.com/blog/hugo-static-site/).
+
+### Quarto 
+For some projects Quarto may be useful to publish articles, reports, presentation, websites, blogs, and books. 
+
+See [this comprehensive guide to using Quarto and explore multiple tutorials](https://quarto.org/docs/guide/).
 
 ## Data
 
