@@ -32,7 +32,7 @@ DataCamp Courses:
 * [Git for Data Scientists](https://www.datacamp.com/courses/introduction-to-git-for-data-science)
 * [GitHub Concepts](https://www.datacamp.com/courses/github-concepts)
 
-For premium DataCamp subscription go to: _[Premium DataCamp access](https://www.datacamp.com/groups/shared_links/a88c8a218963bb637aa5e933ac615626815c76481a4ebb30dfca206ea9de5397)_
+For premium DataCamp subscription, please check out this link: _[Premium DataCamp access](https://www.datacamp.com/groups/shared_links/98b9065e22fed54a54b1f9821a070cc9b478c96953100c874ee85765a75b3cdf)_
 
 Other valuable guides are:
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
