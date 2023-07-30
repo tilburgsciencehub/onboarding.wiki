@@ -1,7 +1,6 @@
 # Your work = your flexibility
 
-At Tilburg Science Hub, your working hours are Monday - Friday before 8 pm. __In practice, you can choose yourself *when* to work.__ Let's say you have something else to do during the day, it's perfectly fine working in the evenings or on weekends. It's just that we don't pay anything extra if you (voluntarily) choose to allocate your work differently.
-
+At Tilburg Science Hub, your working hours are Monday - Friday before 8 pm. __In practice, you can choose yourself *when* to work.__ Let's say you have something else to do during the day, it's perfectly fine working in the evenings or on weekends.
 
 ## When to track my working hours
 - Always log your working hours, no matter whether you're just meeting for our weekly "WOW" Meeting, or whether you're working on a project.
@@ -18,5 +17,5 @@ Note that you receive your salary around the 24th of the month following the mon
 
 ## Join Clockify now!
 - We have to invite you to join our workspace on Clockify - not having received an invite? Get in touch with a member of the core team.
-- When you're creating your Clockify account, please fill in your first name followed by your surname(s) in the name field. This will help ensure that your name is correctly displayed on the monthly PDF form that is automatically generated for you.
+- When you're creating your Clockify account, please fill in **only your first name followed by your surname(s)** in the name field. This will help ensure that your name is correctly displayed on the monthly PDF form that is automatically generated for you.
 - More questions? Check [this FAQ](https://clockify.me/help/faq/i-received-an-invitation-but-i-can-not-join-the-team) or this YouTube video ([timer option feature](https://youtu.be/R_SupqwTE58?t=563), [manual model](https://youtu.be/R_SupqwTE58?t=675)).
