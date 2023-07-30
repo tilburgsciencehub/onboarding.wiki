@@ -19,7 +19,7 @@ __RA pool:__
 |Name   |E-mail   |GitHub handle   |
 |---|---|---|
 |Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
-|Paulina Ambroziak |p.k.ambroziak@tilburguniversity.edu  |[@MKT-Analytics](https://github.com/MKT-Analytics)   |
+|Paulina Ambroziak |p.k.ambroziak@tilburguniversity.edu  |[@paulina-ambroziak](https://github.com/paulina-ambroziak)   |
 |Thierry Lahaije |t.p.lahaije@tilburguniversity.edu  |[@thierrylahaije](https://github.com/thierrylahaije)   |
 |Gastón Mullin |g.mullin@tilburguniversity.edu |[@gmullin-tiu](https://github.com/gmullin-tiu)   |
 |Diego Sánchez Pérez |d.sanchezperez@tilburguniversity.edu |[@DiSanchz](https://github.com/DiSanchz)   |
