@@ -10,6 +10,8 @@ The Tilburg Science Hub website's repository is accessible at: https://github.co
 
 ## 2.2 Clone or Update the Repository
 
+You don't need to fork the repository; you can simply clone it.
+
 ### Clone
 To clone the website's repository, open a terminal or Git Bash and use the "git clone" command ("git clone https://github.com/tilburgsciencehub/website"). Alternatively, use the GitHub Desktop app: click "File" -> "Clone repository...", and enter the URL of the repository as well as the local path on your device (see picture below) or follow this official GitHub guide for more options: [Cloning a Repository from GitHub to GitHub Desktop](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/adding-and-cloning-repositories/cloning-a-repository-from-github-to-github-desktop).
 
@@ -28,9 +30,9 @@ If you've cloned the website before, ensure your local repository is up to date 
 
 ![pull-origin](https://github.com/tilburgsciencehub/onboarding/assets/62939823/76d48835-985c-469b-9704-a01d4d9e5fb8)
 
-## 2.3 Organize the New Content in the Correct Folder
+## 2.3 Organize the New Content
 
-Place all new content in the "content" folder of the website's repository. Within this folder, you'll find thematically organized folders for building blocks, tutorials, and examples. Within each of these folders, you will find folders with topics. If your topic is not already covered, create a new sub-folder that aligns with the subject matter.
+Place all new content in the "content" folder of the website's repository. Within this folder, you'll find thematically organized folders for building blocks, tutorials, and examples. Within each of these folders, you will find folders with topics.
 **When naming your Markdown file, please use meaningful and descriptive titles, avoiding the use of capital letters and spaces in the file names.**
 
 ![folders](https://github.com/tilburgsciencehub/onboarding/assets/62939823/2566baa9-8d24-46eb-a4e7-2131c65dd899)
