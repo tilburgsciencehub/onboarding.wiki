@@ -18,6 +18,11 @@
   * [Confidentiality agreement (NDA)](https://github.com/tilburgsciencehub/onboard/wiki/Confidentiality-agreement)
   * [Working on papers & slides](https://github.com/tilburgsciencehub/onboard/wiki/Papers-&-Slides)
   * [Releases and Production](https://github.com/tilburgsciencehub/onboard/wiki/Releases-and-Production)
+* Contributing to the TSH website
+  * [Content Creation](https://github.com/tilburgsciencehub/onboarding/wiki/Content-Creation)
+  * [Website's Repository](https://github.com/tilburgsciencehub/onboarding/wiki/Website's-Repository)
+  * [Preview the Website](https://github.com/tilburgsciencehub/onboarding/wiki/Preview-the-Website)
+  * [Publish the Changes](https://github.com/tilburgsciencehub/onboarding/wiki/Publish-the-Changes)
 #### For external researchers/co-authors
 * [Onboarding for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
 
