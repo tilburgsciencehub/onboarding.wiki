@@ -29,7 +29,6 @@ If you've cloned the website before, ensure your local repository is up to date 
 ## 2.3 Organize the New Content in the Correct Folder
 
 Place all new content in the "content" folder of the website's repository. Within this folder, you'll find thematically organized folders for building blocks, tutorials, and examples. Within each of these folders, you will find folders with topics. If your topic is not already covered, create a new sub-folder that aligns with the subject matter.
+**When naming your Markdown file, please use meaningful and descriptive titles, avoiding the use of capital letters and spaces in the file names.**
 
-![folders](https://github.com/tilburgsciencehub/onboarding/assets/62939823/597d673b-197c-414c-aa33-658aae188a6b)
-
-**When naming your Markdown file, please use meaningful and descriptive titles, avoiding the use of capital letters and spaces in the file and folder names.**
+![folders](https://github.com/tilburgsciencehub/onboarding/assets/62939823/2566baa9-8d24-46eb-a4e7-2131c65dd899)
