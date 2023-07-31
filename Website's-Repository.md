@@ -21,9 +21,11 @@ To clone the website's repository, open a terminal or Git Bash and use the "git 
 If you've cloned the website before, ensure your local repository is up to date with the latest changes from the remote repository. To achieve this, use the "Git pull" command in your terminal. This command will fetch the changes from the remote repository and automatically merge them into your current local branch. If you prefer using GitHub Desktop, follow these steps:
 
 1. Click on the "Fetch origin" button to retrieve the latest changes from the remote repository.
+
 ![fetch-origin](https://github.com/tilburgsciencehub/onboarding/assets/62939823/ae9f7ac4-d882-44e3-8dd8-1d13c2716147)
 
 2. After fetching, click on the "Pull origin" button to merge the changes into your current local branch.
+
 ![pull-origin](https://github.com/tilburgsciencehub/onboarding/assets/62939823/76d48835-985c-469b-9704-a01d4d9e5fb8)
 
 ## 2.3 Organize the New Content in the Correct Folder
