@@ -23,7 +23,7 @@ __Individual GitHub repositories document their own requirements, including spec
 - We use "Projects" on GitHub to brainstorm/keep track about new ideas/tasks/stuff to work on ("backlog"), and manage our current [Scrum-like sprint](https://tilburgsciencehub.com/learn/scrum) in "to do's", "in progress", and "done".
 
 Anyone who is new to Git / GitHub should start by reading the following GitHub guides:
-- [An Interactive Tutorial to using GitHub](https://lab.github.com/githubtraining/introduction-to-github)
+- [An Interactive Tutorial to using GitHub](https://github.com/skills/introduction-to-github)
 - [Get Started with Using Git and GitHub](https://tilburgsciencehub.com/learn/versioning)
 - [The Most Important Git Commands You Should Know](https://tilburgsciencehub.com/use/git-bash)
 
