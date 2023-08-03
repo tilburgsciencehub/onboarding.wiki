@@ -23,7 +23,7 @@ Finally, if Scrum is new to you, please [familiarize yourself with it here](http
 
 ### The default is GitHub
 
-Communication about project-related work occurs on our GitHub repositories (most likely https://github.com/tilburgsciencehub/website; unless you are working in any project-specific repository, see https://github.com/tilburgsciencehub.com/repositories) or in the conversation sections of specific issues of [the Project board](https://github.com/orgs/tilburgsciencehub/projects).
+Communication about project-related work occurs on our GitHub repositories (most likely https://github.com/tilburgsciencehub/website; unless you are working in any project-specific repository, see https://github.com/tilburgsciencehub.com/repositories). The conversation section beneath an issue/task on the [Project board](https://github.com/orgs/tilburgsciencehub/projects) is also an appropriate space to communicate about this issue with team members. 
 
 ### Personal communication within the Tilburg Science Hub team
 
