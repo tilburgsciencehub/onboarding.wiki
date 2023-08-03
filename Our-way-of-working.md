@@ -10,7 +10,7 @@ Our way of working may be different from what you've been used to. Therefore, it
 
 __Our key tools are:__
 - GitHub Repositories (for each project, like our core platform, but also for each research project)
-    - ➡️ [check out the repository for our core platform here](https://github.com/tilburgsciencehub/website) 
+    - ➡️ [check out the repository for our core platform, called "website" here](https://github.com/tilburgsciencehub/website) 
 - GitHub Issues, that clearly define manageable tasks and assign team members to it.
     - ➡️ [familiarize yourself with GitHub](https://github.com/skills/introduction-to-github) 
     - ➡️ [learn now how to write good issues, and work on them to get the job done](https://tilburgsciencehub.com/write/issues) 
@@ -23,7 +23,7 @@ Finally, if Scrum is new to you, please [familiarize yourself with it here](http
 
 ### The default is GitHub
 
-Communication about project-related work occurs on our GitHub repositories (most likely https://github.com/tilburgsciencehub/website; unless you are working in any project-specific repository, see https://github.com/tilburgsciencehub.com/repositories).
+Communication about project-related work occurs on our GitHub repositories (most likely https://github.com/tilburgsciencehub/website; unless you are working in any project-specific repository, see https://github.com/tilburgsciencehub.com/repositories) or in the conversation sections of specific issues of [the Project board](https://github.com/orgs/tilburgsciencehub/projects).
 
 ### Personal communication within the Tilburg Science Hub team
 
@@ -39,7 +39,7 @@ Meeting somebody outside of Tilburg University? You can use Teams or [Zoom](http
 
 ### Weekly WOW meetings
 
-WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ac68dde89365b42128a6f37235bede28b%40thread.tacv2/1675354666091?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22f3a1ba62-794e-4215-8ed4-20d482b99a0c%22%7d) on Mondays from 4:40 pm to 5:00 pm. In these meetings, we briefly check-in, mention a WOW we experienced, and share what we’re working on.
+WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ac68dde89365b42128a6f37235bede28b%40thread.tacv2/1675354666091?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22f3a1ba62-794e-4215-8ed4-20d482b99a0c%22%7d) on Mondays from 4:30 pm to 5:00 pm. In these meetings, we briefly check-in, mention a WOW we experienced, and share what we’re working on.
  
 <!---
 Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
