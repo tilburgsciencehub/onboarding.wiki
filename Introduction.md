@@ -17,6 +17,6 @@
 
 - Finally, you probably still need to develop your coding and collaboration skills before you can fully enjoy your work. Good places to start are:
   * The course ["Data Preparation and Workflow Management"](https://dprep.hannesdatta.com) - it's available open access, but you can also audit the course twice a year.
-  * Don't have the time to follow the course? And are you unfamiliar with what GitHub is and how it can be used to collaborate? Then please take the [time to follow this interactive introduction to GitHub](https://lab.github.com/githubtraining/introduction-to-github). It's quite important you manage GitHub well, as essentially our entire project management and coding takes place on GitHub.
+  * Don't have the time to follow the course? And are you unfamiliar with what GitHub is and how it can be used to collaborate? Then please take the time to follow this [interactive introduction to GitHub](https://github.com/skills/introduction-to-github). It's quite important you manage GitHub well, as essentially our entire project management and coding takes place on GitHub.
 - Discovered this amazing new tool or great code snippet that made your day? Share it with others & directly port it to our platform!
 
