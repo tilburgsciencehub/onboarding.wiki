@@ -136,9 +136,9 @@ As an "offline" version of Overleaf, LyX is used by many researchers. Documentat
 [Install LyX](https://tilburgsciencehub.com/get/latex)
 
 
-### Text editors
+### Visual Studio Code
 
-Content for our website is written in Markdown files. A useful text editor for creating Markdown files is [VS Code](https://code.visualstudio.com/). To set up VS Code, you can use [this building block](https://tilburgsciencehub.com/building-blocks/configure-your-computer/statistics-and-computation/vscode/). And [this page](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/texteditors/) compares multiple text editors. 
+Content for our website is written in Markdown files. A useful text editor for creating Markdown files is [Visual Studio Code](https://code.visualstudio.com/). To set up Visual Studio Code, you can use [this building block](https://tilburgsciencehub.com/building-blocks/configure-your-computer/statistics-and-computation/vscode/). And [this page](https://tilburgsciencehub.com/building-blocks/develop-your-research-skills/tips/texteditors/) compares multiple text editors. 
 
 ### Make and other optional tools
 
