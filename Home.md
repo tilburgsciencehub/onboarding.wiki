@@ -17,7 +17,7 @@ Our approach is different from how you may have organized your work before. We a
  
 ## Feedback?
 
-If you want to share your feedback, questions, and suggestions about this wiki, please reach out to us directly or via `tsh [at] tilburguniversity [dot] edu`. As a member of the Tilburg Science Hub team, you can edit these pages yourself!
+If you want to share your feedback, questions, and suggestions about this wiki, please reach out to us directly or via `tsh@tilburguniversity.edu`. As a member of the Tilburg Science Hub team, you can edit these pages yourself!
 
 
 ***
