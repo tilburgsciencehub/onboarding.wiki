@@ -10,11 +10,14 @@ If the local preview looks good, it's time to publish the changes. Whether you'r
 
 ![branch](https://github.com/tilburgsciencehub/onboarding/assets/62939823/627d0c17-b69f-44fa-8e17-c983a8ae1480)
 
+Creating a new branch can be done on the GitHub Website as well: when you are in the right repository, navigate to the branches and find the green "New branch" button on the right of your screen. 
+
 ## 4.2 Make Changes
 Make the necessary changes to the code or files in your local repository. If you have made the changes before creating a new branch, make sure to bring your changes to the new branch when switching the branches (only when using GitHub Desktop).
 
 ![switch-branch](https://github.com/tilburgsciencehub/onboarding/assets/62939823/4dbf16e8-e1e2-4ec6-9070-bfc48f26d7a9)
 
+On the GitHub website, you also have the option to edit an existing file or upload a new file to make changes. Depending on the change you want to make, you may prefer using the GitHub website or GitHub Desktop. The same principle applies to the following steps; while the GitHub website might be more user-friendly and intuitive for beginners, the Desktop version is usually more efficient once you become familiar with it.
 
 ## 4.3 Commit Changes
 
