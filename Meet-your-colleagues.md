@@ -19,7 +19,6 @@ __RA pool:__
 |Name   |E-mail   |GitHub handle   |
 |---|---|---|
 |Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
-|Paulina Ambroziak |p.k.ambroziak@tilburguniversity.edu  |[@paulina-ambroziak](https://github.com/paulina-ambroziak)   |
 |Thierry Lahaije |t.p.lahaije@tilburguniversity.edu  |[@thierrylahaije](https://github.com/thierrylahaije)   |
 |Gastón Mullin |g.mullin@tilburguniversity.edu |[@gmullin-tiu](https://github.com/gmullin-tiu)   |
 |Diego Sánchez Pérez |d.sanchezperez@tilburguniversity.edu |[@DiSanchz](https://github.com/DiSanchz)   |
@@ -44,6 +43,7 @@ __Alumni:__
 |Pam Dupont   | p.h.dupont@tilburguniversity.edu  | ---  |
 |Julie Habets |j.n.g.habets@tilburguniversity.edu |[@juliehabets](https://github.com/juliehabets)   |
 |Cas Ruger |c.a.s.ruger@tilburguniversity.edu  |[@casruger](https://github.com/casruger)   |
+|Paulina Ambroziak |p.k.ambroziak@tilburguniversity.edu  |[@paulina-ambroziak](https://github.com/paulina-ambroziak)   |
 
 
 
