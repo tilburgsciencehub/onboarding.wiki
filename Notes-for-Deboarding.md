@@ -4,11 +4,11 @@ We'd appreciate it if you could take care of the following steps before you leav
 
 * **Teams:** Exit the Tilburg Science Hub's Teams channel. Ensure you leave the respective team in the Teams channel and remove the WOW meeting from your calendar.
 * **Clockify:** The admin will handle the deactivation of your Clockify account.
-* **[Meet your Colleagues](https://github.com/tilburgsciencehub/onboarding/wiki/Meet-your-colleagues):** Remove yourself from the RA pool column and move yourself to alumni column.
+* **[Meet your Colleagues](https://github.com/tilburgsciencehub/onboarding/wiki/Meet-your-colleagues):** Shift yourself from the RA pool column to the alumni column on the page.
 * **Twitter:** If applicable, remove access to the Tilburg Science Hub's Twitter channel.
 * **LinkedIn:** If applicable, remove access to the Tilburg Science Hub's LinkedIn channel.
 * **Google Analytics:** If applicable, remove access to the Tilburg Science Hub's Google Analytics.
-* **[Github Team](https://github.com/orgs/tilburgsciencehub/teams/tilburg-science-lab):** Remove yourself from the Tilburg Science Hub's Github team. 
+* **[Github Team](https://github.com/orgs/tilburgsciencehub/teams/tilburg-science-lab):** Leave the Tilburg Science Hub's team on Github. 
 
 # Your Tilburg Science Hub Recommendation Letter 
 
