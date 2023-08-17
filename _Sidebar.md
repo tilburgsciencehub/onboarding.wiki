@@ -23,6 +23,8 @@
   * [Website's Repository](https://github.com/tilburgsciencehub/onboarding/wiki/Website's-Repository)
   * [Preview the Website](https://github.com/tilburgsciencehub/onboarding/wiki/Preview-the-Website)
   * [Publish the Changes](https://github.com/tilburgsciencehub/onboarding/wiki/Publish-the-Changes)
+* [Notes for deboarding](https://github.com/tilburgsciencehub/onboarding/wiki/Notes-for-deboarding)
+
 #### For external researchers/co-authors
 * [Onboarding for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers)
 
