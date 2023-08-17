@@ -8,7 +8,8 @@ We'd appreciate it if you could take care of the following steps before you leav
 * **Twitter:** If applicable, remove access to the Tilburg Science Hub's Twitter channel.
 * **LinkedIn:** If applicable, remove access to the Tilburg Science Hub's LinkedIn channel.
 * **Google Analytics:** If applicable, remove access to the Tilburg Science Hub's Google Analytics.
-* **[Github Team](https://github.com/orgs/tilburgsciencehub/teams/tilburg-science-lab):** Leave the Tilburg Science Hub's team on Github. 
+* **[Github Team](https://github.com/orgs/tilburgsciencehub/teams/tilburg-science-lab):** Leave the Tilburg Science Hub's team on Github.
+* **Website Repository:** Delete the cloned repository of the Tilburg Science Hub website from your laptop.
 
 # Your Tilburg Science Hub Recommendation Letter 
 
