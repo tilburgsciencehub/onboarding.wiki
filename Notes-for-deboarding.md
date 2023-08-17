@@ -1,4 +1,14 @@
-# Deboarding checklist
+# Checklist for deboarding
+
+We'd appreciate it if you could take care of the following steps before you leave our organization:
+
+* **Teams: **Exit the Tilburg Science Hub's Teams channel. Ensure you leave the respective team in the Teams channel and remove the WOW meeting from your calendar.
+* **Clockify:** The admin will handle the deactivation of your Clockify account.
+* **[Meet your Colleagues](https://github.com/tilburgsciencehub/onboarding/wiki/Meet-your-colleagues):** Remove yourself from the RA pool column and move it to alumni column.
+* **Twitter:** If applicable, remove access to the Tilburg Science Hub's Twitter channel.
+* **LinkedIn:** If applicable, remove access to the Tilburg Science Hub's LinkedIn channel.
+* **Google Analytics:** If applicable, remove access to the Tilburg Science Hub's Google Analytics.
+* **[Github Team](https://github.com/orgs/tilburgsciencehub/teams/tilburg-science-lab):** Remove yourself from the Tilburg Science Hub's Github team. 
 
 # Your Tilburg Science Hub Recommendation Letter 
 
