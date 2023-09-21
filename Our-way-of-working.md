@@ -39,7 +39,13 @@ Meeting somebody outside of Tilburg University? You can use Teams or [Zoom](http
 
 ### Weekly WOW meetings
 
-WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19%3ac68dde89365b42128a6f37235bede28b%40thread.tacv2/1675354666091?context=%7b%22Tid%22%3a%227a5561df-6599-4898-8a20-cce41db3b44f%22%2c%22Oid%22%3a%22f3a1ba62-794e-4215-8ed4-20d482b99a0c%22%7d) on Mondays from 4:30 pm to 5:00 pm. In these meetings, we briefly check-in, mention a WOW we experienced, and share what we’re working on.
+#### How to join?
+WOW meetings are held via [Teams](https://teams.microsoft.com/l/meetup-join/19:meeting_MGQ2NTUzYzMtZjBkMy00YTY4LTg2MmItNjQ4NDZmMzU3ZmFh@thread.v2/0?context=%7B%22Tid%22:%227a5561df-6599-4898-8a20-cce41db3b44f%22,%22Oid%22:%22f3a1ba62-794e-4215-8ed4-20d482b99a0c%22%7D) on Mondays from 4:30 pm to 5:00 pm. In these meetings, we briefly check-in, mention a WOW we experienced, and share what we’re working on.
+
+You can join the meeting by clicking on this link, or by adding it to your teams calendar via the Tilburg Science Hub channel. This way you can look at your agenda every Monday, click on the meeting and participate in this way. This link is always the same throughout the academic year. However, this may change after the summer holidays. Keep an eye on your email and the teams channel for the new link. 
+
+#### Absence
+If you cannot attend the WOW meeting, you can post a message on the teams channel or in the chat of the WOW meeting to inform the rest of the team of your absence. This way, everyone sees the message and is informed when they open their teams and join the meeting.
  
 <!---
 Before the meeting, please send us an email with ➡️ [your meeting preparation](https://github.com/tilburgsciencehub/onboarding/wiki/RA-meetings).
