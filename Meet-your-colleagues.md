@@ -18,18 +18,19 @@ __Core members:__
 __RA pool:__
 |Name   |E-mail   |GitHub handle   |
 |---|---|---|
-|Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
 |Thierry Lahaije |t.p.lahaije@tilburguniversity.edu  |[@thierrylahaije](https://github.com/thierrylahaije)   |
-|Gastón Mullin |g.mullin@tilburguniversity.edu |[@gmullin-tiu](https://github.com/gmullin-tiu)   |
 |Diego Sánchez Pérez |d.sanchezperez@tilburguniversity.edu |[@DiSanchz](https://github.com/DiSanchz)   |
-|Ana Bianca Luca |a.b.luca@tilburguniversity.edu |[@ana-bianca-luca](https://github.com/ana-bianca-luca)   |
 |Fernando Iscar |f.iscar@tilburguniversity.edu |[@Fernando-Iscar](https://github.com/Fernando-Iscar)   |
 |Valerie Vossen |v.a.p.m.vossen@tilburguniversity.edu |[@valerievossen](https://github.com/valerievossen)   |
 |Niels Rahder |n.j.rahder@tilburguniversity.edu |[@NielsRahder](https://github.com/NielsRahder)   |
 |Fleur Le Mire |f.m.d.lemire@tilburguniversity.edu |[@fleurlemire](https://github.com/fleurlemire)   |
 |Aakriti Gupta |a.gupta_4@tilburguniversity.edu |[@Aakriti-G](https://github.com/Aakriti-G)   |
-
-
+|Jonas Klein |j.b.klein@tilburguniversity.edu |[KleinJonasUVT](https://github.com/KleinJonasUVT)   |
+|Matthijs van Gils |m.vangils_2@tilburguniversity.edu |[MatthijsvanGils](https://github.com/MatthijsvanGils)  |
+|Matthijs ten Tije |m.a.n.tentije@tilburguniversity.edu |[MatthijstenTije](https://github.com/MatthijstenTije)  |
+|Matteo Zicari |M.Zicari@tilburguniversity.edu |[matteozicari](https://github.com/matteozicari)   |
+|Virginia Mirabile |v.mirabile@tilburguniversity.edu |[VirginiaMirabile](https://github.com/VirginiaMirabile)  |
+|Kheiry Schooli |k.sohooli@tilburguniversity.edu |[K-Schooli](https://github.com/K-sohooli)   |
 
 
 
@@ -44,6 +45,9 @@ __Alumni:__
 |Julie Habets |j.n.g.habets@tilburguniversity.edu |[@juliehabets](https://github.com/juliehabets)   |
 |Cas Ruger |c.a.s.ruger@tilburguniversity.edu  |[@casruger](https://github.com/casruger)   |
 |Paulina Ambroziak |p.k.ambroziak@tilburguniversity.edu  |[@paulina-ambroziak](https://github.com/paulina-ambroziak)   |
+|Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
+|Ana Bianca Luca |a.b.luca@tilburguniversity.edu |[@ana-bianca-luca](https://github.com/ana-bianca-luca)   |
+|Gastón Mullin |g.mullin@tilburguniversity.edu |[@gmullin-tiu](https://github.com/gmullin-tiu)   |
 
 
 
