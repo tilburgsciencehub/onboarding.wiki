@@ -25,12 +25,12 @@ __RA pool:__
 |Niels Rahder |n.j.rahder@tilburguniversity.edu |[@NielsRahder](https://github.com/NielsRahder)   |
 |Fleur Le Mire |f.m.d.lemire@tilburguniversity.edu |[@fleurlemire](https://github.com/fleurlemire)   |
 |Aakriti Gupta |a.gupta_4@tilburguniversity.edu |[@Aakriti-G](https://github.com/Aakriti-G)   |
-|Jonas Klein |j.b.klein@tilburguniversity.edu |[KleinJonasUVT](https://github.com/KleinJonasUVT)   |
-|Matthijs van Gils |m.vangils_2@tilburguniversity.edu |[MatthijsvanGils](https://github.com/MatthijsvanGils)  |
-|Matthijs ten Tije |m.a.n.tentije@tilburguniversity.edu |[MatthijstenTije](https://github.com/MatthijstenTije)  |
-|Matteo Zicari |M.Zicari@tilburguniversity.edu |[matteozicari](https://github.com/matteozicari)   |
-|Virginia Mirabile |v.mirabile@tilburguniversity.edu |[VirginiaMirabile](https://github.com/VirginiaMirabile)  |
-|Kheiry Schooli |k.sohooli@tilburguniversity.edu |[K-Schooli](https://github.com/K-sohooli)   |
+|Jonas Klein |j.b.klein@tilburguniversity.edu |[@KleinJonasUVT](https://github.com/KleinJonasUVT)   |
+|Matthijs van Gils |m.vangils_2@tilburguniversity.edu |[@MatthijsvanGils](https://github.com/MatthijsvanGils)  |
+|Matthijs ten Tije |m.a.n.tentije@tilburguniversity.edu |[@MatthijstenTije](https://github.com/MatthijstenTije)  |
+|Matteo Zicari |M.Zicari@tilburguniversity.edu |[@matteozicari](https://github.com/matteozicari)   |
+|Virginia Mirabile |v.mirabile@tilburguniversity.edu |[@VirginiaMirabile](https://github.com/VirginiaMirabile)  |
+|Kheiry Schooli |k.sohooli@tilburguniversity.edu |[@K-Schooli](https://github.com/K-sohooli)   |
 
 
 
