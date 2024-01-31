@@ -23,7 +23,6 @@ __RA pool:__
 |Fernando Iscar |f.iscar@tilburguniversity.edu |[@Fernando-Iscar](https://github.com/Fernando-Iscar)   |
 |Valerie Vossen |v.a.p.m.vossen@tilburguniversity.edu |[@valerievossen](https://github.com/valerievossen)   |
 |Niels Rahder |n.j.rahder@tilburguniversity.edu |[@NielsRahder](https://github.com/NielsRahder)   |
-|Fleur Le Mire |f.m.d.lemire@tilburguniversity.edu |[@fleurlemire](https://github.com/fleurlemire)   |
 |Aakriti Gupta |a.gupta_4@tilburguniversity.edu |[@Aakriti-G](https://github.com/Aakriti-G)   |
 |Jonas Klein |j.b.klein@tilburguniversity.edu |[@KleinJonasUVT](https://github.com/KleinJonasUVT)   |
 |Matthijs van Gils |m.vangils_2@tilburguniversity.edu |[@MatthijsvanGils](https://github.com/MatthijsvanGils)  |
@@ -48,7 +47,7 @@ __Alumni:__
 |Roshini Sudhaharan |r.sudhaharan@tilburguniversity.edu  |[@srosh2000](https://github.com/srosh2000)   |
 |Ana Bianca Luca |a.b.luca@tilburguniversity.edu |[@ana-bianca-luca](https://github.com/ana-bianca-luca)   |
 |Gastón Mullin |g.mullin@tilburguniversity.edu |[@gmullin-tiu](https://github.com/gmullin-tiu)   |
-
+|Fleur Le Mire |f.m.d.lemire@tilburguniversity.edu |[@fleurlemire](https://github.com/fleurlemire)   |
 
 
 see also here for [alumni reviews](https://github.com/tilburgsciencehub/onboard/wiki/Alumni)
