@@ -14,7 +14,8 @@ Our approach is different from how you may have organized your work before. We a
 
 - Are you a team member (e.g., Research Assistant), Ph.D. student and/or co-author, or student? ➡️ __Please get started using the sidebar menu!__
 - Are you a researcher or co-author? ➡️ See our [quick start-up guide for external researchers](https://github.com/tilburgsciencehub/onboarding/wiki/Onboarding-for-Researchers).
- 
+- View our [2024 onboarding tutorial](https://lachlandeer.github.io/2024-02-tsh-onboarding/)
+
 ## Feedback?
 
 If you want to share your feedback, questions, and suggestions about this wiki, please reach out to us directly or via `tsh@tilburguniversity.edu`. As a member of the Tilburg Science Hub team, you can edit these pages yourself!
