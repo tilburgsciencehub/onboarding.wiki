@@ -36,3 +36,11 @@ When creating the content, ensure compliance with our guidelines:
 ➡️ [Code of Conduct](https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/code-of-conduct/)
 
 ➡️ [Style and Writing Guidelines](https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/style-guide/)
+
+## 1.6 Follow SEO guidelines
+
+When creating content also try to ensure your content aligns with SEO practices:
+
+➡️ [SEO Tips for the team](https://github.com/KleinJonasUVT/tilburg.ai/issues/20)
+
+➡️ [Video for finding keywords to rank on Google](https://www.youtube.com/watch?v=3W0Nmd350bs)
