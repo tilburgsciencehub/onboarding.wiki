@@ -31,6 +31,7 @@ __RA pool:__
 |Virginia Mirabile |v.mirabile@tilburguniversity.edu |[@VirginiaMirabile](https://github.com/VirginiaMirabile)  |
 |Kheiry Schooli |k.sohooli@tilburguniversity.edu |[@K-Schooli](https://github.com/K-sohooli)   |
 |Marijn Bransen |M.Bransen@tilburguniversity.edu |[@marijnbransen1998](https://github.com/marijnbransen1998)   |
+|Lisa Holling |l.holling@tilburguniversity.edu |[@Lisa-Holling](https://github.com/lisa-holling)   |
 
 
 __Alumni:__
