@@ -32,9 +32,9 @@ The templates include instructions on how to structure the content and fill in r
 
 When creating the content, ensure compliance with our guidelines:
 
-➡️ [Code of Conduct](https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/code-of-conduct/)
+➡️ [Code of Conduct](https://tilburgsciencehub.com/topics/collaborate-share/project-management/engage-open-science/contribute-to-tilburg-science-hub/code-of-conduct/)
 
-➡️ [Style and Writing Guidelines](https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/style-guide/)
+➡️ [Style and Writing Guidelines](https://tilburgsciencehub.com/topics/collaborate-share/project-management/engage-open-science/contribute-to-tilburg-science-hub/style-guide/#)
 
 ## 1.6 Follow SEO guidelines
 
