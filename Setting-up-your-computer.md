@@ -61,9 +61,9 @@ You can read more on [how to work with large files on GitHub here](https://tilbu
 ### Hugo
 If you want to make changes to the website and see how these would look, you need to host the website locally with Hugo. You can read how to install Hugo on [this site](https://gohugo.io/getting-started/installing/).
 
-To see how to run the site local see our [contribute page](https://tilburgsciencehub.com/tutorials/more-tutorials/contribute-to-tilburg-science-hub/pullrequests/#if-you-want-to-write-new-content).
+To see how to run the site local see our [contribute page](https://tilburgsciencehub.com/topics/collaborate-share/project-management/engage-open-science/contribute-to-tilburg-science-hub/contribute/).
 
-Some resources for learning more about building a website with Hugo are [our tutorial on Hugo](https://tilburgsciencehub.com/tutorials/code-like-a-pro/hugo-website/hugo-website-overview/) or [this article](https://kinsta.com/blog/hugo-static-site/).
+Some resources for learning more about building a website with Hugo are [our tutorial on Hugo](https://tilburgsciencehub.com/topics/collaborate-share/share-your-work/content-creation/hugo-website/hugo-website-overview/) or [this article](https://kinsta.com/blog/hugo-static-site/).
 
 ### Quarto 
 For some projects Quarto may be useful to publish articles, reports, presentation, websites, blogs, and books. 
