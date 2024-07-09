@@ -6,7 +6,7 @@ If the local preview looks good, it's time to publish the changes. Whether you'r
 
 ## 4.1 Create a New Branch
 
-[Follow Best Practices for Naming Git Branches](https://tilburgsciencehub.com/building-blocks/collaborate-and-share-your-work/use-github/naming-git-branches/) and use "git checkout -b <branch_name>" in terminal/command prompt to create and switch to a new branch, or use GitHub Desktop - "New branch" button.
+[Follow Best Practices for Naming Git Branches](https://tilburgsciencehub.com/topics/automation/version-control/advanced-git/naming-git-branches/) and use "git checkout -b <branch_name>" in terminal/command prompt to create and switch to a new branch, or use GitHub Desktop - "New branch" button.
 
 ![branch](https://github.com/tilburgsciencehub/onboarding/assets/62939823/627d0c17-b69f-44fa-8e17-c983a8ae1480)
 
