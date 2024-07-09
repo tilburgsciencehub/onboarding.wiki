@@ -6,7 +6,7 @@ To preview changes and see how they will look on the website, follow these steps
 
 ## 3.1 Install Hugo
 
-If you don't have Hugo installed, follow the tutorial [Get Hugo](https://tilburgsciencehub.com/tutorials/code-like-a-pro/hugo-website/get-hugo/).
+If you don't have Hugo installed, follow the tutorial [Get Hugo](https://tilburgsciencehub.com/topics/collaborate-share/share-your-work/content-creation/hugo-website/get-hugo/).
 
 ## 3.2 Preview localhost Website
 
