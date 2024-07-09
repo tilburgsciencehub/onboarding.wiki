@@ -18,9 +18,9 @@ All Tilburg Science Hub Building Blocks, Tutorials, and Examples are written as 
 
 Use the following Markdown templates for creating content:
 
-➡️ [Article Template](https://raw.githubusercontent.com/tilburgsciencehub/tsh-website/master/content/tutorials/more-tutorials/contribute-to-tilburg-science-hub/building-block-shell.md)
+➡️ [Article Template](https://raw.githubusercontent.com/tilburgsciencehub/tsh-website/master/content/topics/Collaborate-share/Project-management/engage-open-science/contribute-to-tilburg-science-hub/building-block-shell.md)
 
-➡️ [Tutorial Template](https://raw.githubusercontent.com/tilburgsciencehub/tsh-website/master/content/tutorials/more-tutorials/contribute-to-tilburg-science-hub/tutorial-shell.md)
+➡️ [Tutorial Template](https://raw.githubusercontent.com/tilburgsciencehub/tsh-website/master/content/topics/Collaborate-share/Project-management/engage-open-science/contribute-to-tilburg-science-hub/tutorial-shell.md)
 
 Save these templates as Markdown files with the ".md" file extension.
 
